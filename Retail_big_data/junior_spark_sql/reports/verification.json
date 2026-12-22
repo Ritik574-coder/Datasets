@@ -1,0 +1,3045 @@
+{
+  "checked_at_utc": "2026-12-22T09:17:31.395714+00:00",
+  "python": "3.12.3",
+  "notebooks": [
+    {
+      "file": "01_select_sort_distinct.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true,
+      "untouched_run_all_passed": true
+    },
+    {
+      "file": "02_where_filters.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true,
+      "untouched_run_all_passed": true
+    },
+    {
+      "file": "03_aggregate_functions.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true,
+      "untouched_run_all_passed": true
+    },
+    {
+      "file": "04_group_by_having.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true,
+      "untouched_run_all_passed": true
+    },
+    {
+      "file": "05_string_functions.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true,
+      "untouched_run_all_passed": true
+    },
+    {
+      "file": "06_numbers_and_casting.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true,
+      "untouched_run_all_passed": true
+    },
+    {
+      "file": "07_nulls_and_case.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true,
+      "untouched_run_all_passed": true
+    },
+    {
+      "file": "08_date_functions.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true,
+      "untouched_run_all_passed": true
+    },
+    {
+      "file": "09_joins.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true,
+      "untouched_run_all_passed": true
+    },
+    {
+      "file": "10_subqueries.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true,
+      "untouched_run_all_passed": true
+    },
+    {
+      "file": "11_ctes_and_temp_views.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true,
+      "untouched_run_all_passed": true
+    },
+    {
+      "file": "12_set_operations.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true,
+      "untouched_run_all_passed": true
+    },
+    {
+      "file": "13_basic_data_cleaning.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true,
+      "untouched_run_all_passed": true
+    },
+    {
+      "file": "14_window_functions.ipynb",
+      "question_count": 50,
+      "format_valid": true,
+      "blank_answers": true,
+      "untouched_run_all_passed": true
+    }
+  ],
+  "checks": {
+    "exact_counts_and_unique_prompts": true,
+    "all_notebook_python_syntax": true,
+    "english_prompt_metadata": true,
+    "raw_row_counts": true,
+    "sales_500_rows": true,
+    "raw_blank_fidelity": true,
+    "unique_product_join_keys": true,
+    "unique_store_join_keys": true,
+    "left_join_preserves_500_sale_rows": true,
+    "manual_window_totals": true,
+    "safe_invalid_cast": true,
+    "quantity_dispositions_sum_to_500": true,
+    "manual_tie_ranking": true,
+    "last_value_respects_null": true,
+    "last_value_ignores_null": true,
+    "synthetic_exact_dedup_16_rows": true,
+    "manual_rows_vs_range": true,
+    "all_310_reference_queries_executed": true,
+    "created_temp_views": true
+  },
+  "reference_queries": [
+    {
+      "id": "JS01-01",
+      "executed": true,
+      "result_rows": 10,
+      "result_columns": [
+        "sale_row",
+        "order_id",
+        "product_id"
+      ]
+    },
+    {
+      "id": "JS01-02",
+      "executed": true,
+      "result_rows": 15,
+      "result_columns": [
+        "product_id",
+        "product_name"
+      ]
+    },
+    {
+      "id": "JS01-03",
+      "executed": true,
+      "result_rows": 5,
+      "result_columns": [
+        "store_id",
+        "store_name",
+        "country",
+        "city",
+        "store_type",
+        "store_status",
+        "opening_date"
+      ]
+    },
+    {
+      "id": "JS01-04",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "sku",
+        "catalogue_price"
+      ]
+    },
+    {
+      "id": "JS01-05",
+      "executed": true,
+      "result_rows": 5,
+      "result_columns": [
+        "currency"
+      ]
+    },
+    {
+      "id": "JS01-06",
+      "executed": true,
+      "result_rows": 30,
+      "result_columns": [
+        "currency",
+        "payment_method"
+      ]
+    },
+    {
+      "id": "JS01-07",
+      "executed": true,
+      "result_rows": 22,
+      "result_columns": [
+        "category"
+      ]
+    },
+    {
+      "id": "JS01-08",
+      "executed": true,
+      "result_rows": 10,
+      "result_columns": [
+        "product_id",
+        "price_usd"
+      ]
+    },
+    {
+      "id": "JS01-09",
+      "executed": true,
+      "result_rows": 10,
+      "result_columns": [
+        "product_id",
+        "cost_usd"
+      ]
+    },
+    {
+      "id": "JS01-10",
+      "executed": true,
+      "result_rows": 181,
+      "result_columns": [
+        "store_id",
+        "country",
+        "city"
+      ]
+    },
+    {
+      "id": "JS01-11",
+      "executed": true,
+      "result_rows": 10,
+      "result_columns": [
+        "sale_row",
+        "sale_date"
+      ]
+    },
+    {
+      "id": "JS01-12",
+      "executed": true,
+      "result_rows": 10,
+      "result_columns": [
+        "review_row",
+        "review_date"
+      ]
+    },
+    {
+      "id": "JS01-13",
+      "executed": true,
+      "result_rows": 4,
+      "result_columns": [
+        "store_type"
+      ]
+    },
+    {
+      "id": "JS01-14",
+      "executed": true,
+      "result_rows": 3,
+      "result_columns": [
+        "segment"
+      ]
+    },
+    {
+      "id": "JS01-15",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "quantity",
+        "unit_price",
+        "base_amount"
+      ]
+    },
+    {
+      "id": "JS01-16",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "price_currency"
+      ]
+    },
+    {
+      "id": "JS01-17",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "sale_year"
+      ]
+    },
+    {
+      "id": "JS01-18",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "item_id",
+        "item_name"
+      ]
+    },
+    {
+      "id": "JS01-19",
+      "executed": true,
+      "result_rows": 12,
+      "result_columns": [
+        "customer_id",
+        "registration_date"
+      ]
+    },
+    {
+      "id": "JS01-20",
+      "executed": true,
+      "result_rows": 7,
+      "result_columns": [
+        "order_status",
+        "currency"
+      ]
+    },
+    {
+      "id": "JS02-01",
+      "executed": true,
+      "result_rows": 202,
+      "result_columns": [
+        "sale_row",
+        "sale_id",
+        "order_id",
+        "line_number",
+        "store_id",
+        "product_id",
+        "customer_id",
+        "quantity",
+        "unit_price",
+        "discount_pct",
+        "net_amount",
+        "currency",
+        "payment_method",
+        "promo_code",
+        "order_status",
+        "sale_date"
+      ]
+    },
+    {
+      "id": "JS02-02",
+      "executed": true,
+      "result_rows": 26,
+      "result_columns": [
+        "sale_row",
+        "sale_id",
+        "order_id",
+        "line_number",
+        "store_id",
+        "product_id",
+        "customer_id",
+        "quantity",
+        "unit_price",
+        "discount_pct",
+        "net_amount",
+        "currency",
+        "payment_method",
+        "promo_code",
+        "order_status",
+        "sale_date"
+      ]
+    },
+    {
+      "id": "JS02-03",
+      "executed": true,
+      "result_rows": 201,
+      "result_columns": [
+        "product_id",
+        "price_usd"
+      ]
+    },
+    {
+      "id": "JS02-04",
+      "executed": true,
+      "result_rows": 22,
+      "result_columns": [
+        "store_id",
+        "country"
+      ]
+    },
+    {
+      "id": "JS02-05",
+      "executed": true,
+      "result_rows": 28,
+      "result_columns": [
+        "payment_id",
+        "payment_status"
+      ]
+    },
+    {
+      "id": "JS02-06",
+      "executed": true,
+      "result_rows": 291,
+      "result_columns": [
+        "sale_row",
+        "customer_id"
+      ]
+    },
+    {
+      "id": "JS02-07",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "price_usd"
+      ]
+    },
+    {
+      "id": "JS02-08",
+      "executed": true,
+      "result_rows": 23,
+      "result_columns": [
+        "product_id",
+        "product_name"
+      ]
+    },
+    {
+      "id": "JS02-09",
+      "executed": true,
+      "result_rows": 181,
+      "result_columns": [
+        "store_id"
+      ]
+    },
+    {
+      "id": "JS02-10",
+      "executed": true,
+      "result_rows": 127,
+      "result_columns": [
+        "sale_row",
+        "sale_date"
+      ]
+    },
+    {
+      "id": "JS02-11",
+      "executed": true,
+      "result_rows": 115,
+      "result_columns": [
+        "sale_row",
+        "currency",
+        "payment_method"
+      ]
+    },
+    {
+      "id": "JS02-12",
+      "executed": true,
+      "result_rows": 206,
+      "result_columns": [
+        "product_id",
+        "product_status"
+      ]
+    },
+    {
+      "id": "JS02-13",
+      "executed": true,
+      "result_rows": 0,
+      "result_columns": [
+        "sale_row",
+        "quantity"
+      ]
+    },
+    {
+      "id": "JS02-14",
+      "executed": true,
+      "result_rows": 227,
+      "result_columns": [
+        "review_row",
+        "rating"
+      ]
+    },
+    {
+      "id": "JS02-15",
+      "executed": true,
+      "result_rows": 3,
+      "result_columns": [
+        "review_row",
+        "rating"
+      ]
+    },
+    {
+      "id": "JS02-16",
+      "executed": true,
+      "result_rows": 453,
+      "result_columns": [
+        "product_id",
+        "price_usd",
+        "cost_usd"
+      ]
+    },
+    {
+      "id": "JS02-17",
+      "executed": true,
+      "result_rows": 177,
+      "result_columns": [
+        "sale_row",
+        "promo_code"
+      ]
+    },
+    {
+      "id": "JS02-18",
+      "executed": true,
+      "result_rows": 30,
+      "result_columns": [
+        "customer_id",
+        "segment",
+        "customer_status"
+      ]
+    },
+    {
+      "id": "JS02-19",
+      "executed": true,
+      "result_rows": 137,
+      "result_columns": [
+        "product_id",
+        "price_usd"
+      ]
+    },
+    {
+      "id": "JS02-20",
+      "executed": true,
+      "result_rows": 0,
+      "result_columns": [
+        "sale_row",
+        "quantity",
+        "unit_price",
+        "net_amount"
+      ]
+    },
+    {
+      "id": "JS03-01",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS03-02",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "known_customer_lines"
+      ]
+    },
+    {
+      "id": "JS03-03",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "distinct_customer_ids"
+      ]
+    },
+    {
+      "id": "JS03-04",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "min_price_usd",
+        "max_price_usd"
+      ]
+    },
+    {
+      "id": "JS03-05",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "average_price_usd"
+      ]
+    },
+    {
+      "id": "JS03-06",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "observed_net_inr"
+      ]
+    },
+    {
+      "id": "JS03-07",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "observed_quantity"
+      ]
+    },
+    {
+      "id": "JS03-08",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "first_date",
+        "last_date"
+      ]
+    },
+    {
+      "id": "JS03-09",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "active_products"
+      ]
+    },
+    {
+      "id": "JS03-10",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "raw_country_count"
+      ]
+    },
+    {
+      "id": "JS03-11",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "average_valid_rating"
+      ]
+    },
+    {
+      "id": "JS03-12",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "max_helpful_votes"
+      ]
+    },
+    {
+      "id": "JS03-13",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "successful_attempts"
+      ]
+    },
+    {
+      "id": "JS03-14",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "observed_orders"
+      ]
+    },
+    {
+      "id": "JS03-15",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "average_discount_pct"
+      ]
+    },
+    {
+      "id": "JS03-16",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "null_quantity_lines"
+      ]
+    },
+    {
+      "id": "JS03-17",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "review_rows",
+        "non_null_ratings"
+      ]
+    },
+    {
+      "id": "JS03-18",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "catalogue_gap_usd"
+      ]
+    },
+    {
+      "id": "JS03-19",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "min_quantity",
+        "max_quantity",
+        "average_quantity"
+      ]
+    },
+    {
+      "id": "JS03-20",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "distinct_sold_product_ids"
+      ]
+    },
+    {
+      "id": "JS04-01",
+      "executed": true,
+      "result_rows": 5,
+      "result_columns": [
+        "currency",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS04-02",
+      "executed": true,
+      "result_rows": 5,
+      "result_columns": [
+        "currency",
+        "observed_net"
+      ]
+    },
+    {
+      "id": "JS04-03",
+      "executed": true,
+      "result_rows": 181,
+      "result_columns": [
+        "store_id",
+        "currency",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS04-04",
+      "executed": true,
+      "result_rows": 22,
+      "result_columns": [
+        "category",
+        "product_count"
+      ]
+    },
+    {
+      "id": "JS04-05",
+      "executed": true,
+      "result_rows": 22,
+      "result_columns": [
+        "category",
+        "average_price_usd"
+      ]
+    },
+    {
+      "id": "JS04-06",
+      "executed": true,
+      "result_rows": 14,
+      "result_columns": [
+        "country",
+        "store_count"
+      ]
+    },
+    {
+      "id": "JS04-07",
+      "executed": true,
+      "result_rows": 4,
+      "result_columns": [
+        "payment_status",
+        "attempts"
+      ]
+    },
+    {
+      "id": "JS04-08",
+      "executed": true,
+      "result_rows": 179,
+      "result_columns": [
+        "product_id",
+        "review_count"
+      ]
+    },
+    {
+      "id": "JS04-09",
+      "executed": true,
+      "result_rows": 178,
+      "result_columns": [
+        "product_id",
+        "average_rating"
+      ]
+    },
+    {
+      "id": "JS04-10",
+      "executed": true,
+      "result_rows": 78,
+      "result_columns": [
+        "store_id",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS04-11",
+      "executed": true,
+      "result_rows": 22,
+      "result_columns": [
+        "category",
+        "product_count"
+      ]
+    },
+    {
+      "id": "JS04-12",
+      "executed": true,
+      "result_rows": 5,
+      "result_columns": [
+        "currency",
+        "observed_net"
+      ]
+    },
+    {
+      "id": "JS04-13",
+      "executed": true,
+      "result_rows": 177,
+      "result_columns": [
+        "store_id",
+        "known_customer_ids"
+      ]
+    },
+    {
+      "id": "JS04-14",
+      "executed": true,
+      "result_rows": 35,
+      "result_columns": [
+        "country",
+        "segment",
+        "customer_count"
+      ]
+    },
+    {
+      "id": "JS04-15",
+      "executed": true,
+      "result_rows": 157,
+      "result_columns": [
+        "sale_date",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS04-16",
+      "executed": true,
+      "result_rows": 5,
+      "result_columns": [
+        "product_id",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS04-17",
+      "executed": true,
+      "result_rows": 20,
+      "result_columns": [
+        "product_id",
+        "valid_reviews",
+        "average_rating"
+      ]
+    },
+    {
+      "id": "JS04-18",
+      "executed": true,
+      "result_rows": 30,
+      "result_columns": [
+        "payment_method",
+        "currency",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS04-19",
+      "executed": true,
+      "result_rows": 8,
+      "result_columns": [
+        "department",
+        "min_price_usd",
+        "max_price_usd"
+      ]
+    },
+    {
+      "id": "JS04-20",
+      "executed": true,
+      "result_rows": 145,
+      "result_columns": [
+        "order_id",
+        "line_count"
+      ]
+    },
+    {
+      "id": "JS05-01",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "brand",
+        "trimmed_brand"
+      ]
+    },
+    {
+      "id": "JS05-02",
+      "executed": true,
+      "result_rows": 200,
+      "result_columns": [
+        "customer_id",
+        "email",
+        "lower_email"
+      ]
+    },
+    {
+      "id": "JS05-03",
+      "executed": true,
+      "result_rows": 181,
+      "result_columns": [
+        "store_id",
+        "city",
+        "upper_city"
+      ]
+    },
+    {
+      "id": "JS05-04",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "product_name",
+        "name_length"
+      ]
+    },
+    {
+      "id": "JS05-05",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "product_label"
+      ]
+    },
+    {
+      "id": "JS05-06",
+      "executed": true,
+      "result_rows": 181,
+      "result_columns": [
+        "store_id",
+        "id_prefix"
+      ]
+    },
+    {
+      "id": "JS05-07",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "id_suffix"
+      ]
+    },
+    {
+      "id": "JS05-08",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "underscored_id"
+      ]
+    },
+    {
+      "id": "JS05-09",
+      "executed": true,
+      "result_rows": 181,
+      "result_columns": [
+        "store_id",
+        "store_label"
+      ]
+    },
+    {
+      "id": "JS05-10",
+      "executed": true,
+      "result_rows": 200,
+      "result_columns": [
+        "customer_id",
+        "phone",
+        "phone_digits"
+      ]
+    },
+    {
+      "id": "JS05-11",
+      "executed": true,
+      "result_rows": 200,
+      "result_columns": [
+        "customer_id",
+        "email_domain"
+      ]
+    },
+    {
+      "id": "JS05-12",
+      "executed": true,
+      "result_rows": 230,
+      "result_columns": [
+        "review_row",
+        "original_length",
+        "trimmed_length"
+      ]
+    },
+    {
+      "id": "JS05-13",
+      "executed": true,
+      "result_rows": 23,
+      "result_columns": [
+        "product_id",
+        "product_name"
+      ]
+    },
+    {
+      "id": "JS05-14",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "id_number_text"
+      ]
+    },
+    {
+      "id": "JS05-15",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "padded_row"
+      ]
+    },
+    {
+      "id": "JS05-16",
+      "executed": true,
+      "result_rows": 200,
+      "result_columns": [
+        "customer_id",
+        "full_name",
+        "display_name"
+      ]
+    },
+    {
+      "id": "JS05-17",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "normalized_name"
+      ]
+    },
+    {
+      "id": "JS05-18",
+      "executed": true,
+      "result_rows": 0,
+      "result_columns": [
+        "customer_id",
+        "email"
+      ]
+    },
+    {
+      "id": "JS05-19",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "word_count"
+      ]
+    },
+    {
+      "id": "JS05-20",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "category_key"
+      ]
+    },
+    {
+      "id": "JS06-01",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "_sample_row",
+        "quantity",
+        "parsed_quantity"
+      ]
+    },
+    {
+      "id": "JS06-02",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "_sample_row",
+        "unit_price",
+        "parsed_price"
+      ]
+    },
+    {
+      "id": "JS06-03",
+      "executed": true,
+      "result_rows": 202,
+      "result_columns": [
+        "sale_row",
+        "base_amount"
+      ]
+    },
+    {
+      "id": "JS06-04",
+      "executed": true,
+      "result_rows": 202,
+      "result_columns": [
+        "sale_row",
+        "after_discount_inr"
+      ]
+    },
+    {
+      "id": "JS06-05",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "price_cost_gap_usd"
+      ]
+    },
+    {
+      "id": "JS06-06",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "catalogue_margin_pct"
+      ]
+    },
+    {
+      "id": "JS06-07",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "quantity",
+        "absolute_quantity"
+      ]
+    },
+    {
+      "id": "JS06-08",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "price_usd",
+        "rounded_price_usd"
+      ]
+    },
+    {
+      "id": "JS06-09",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "price_usd",
+        "floor_price",
+        "ceiling_price"
+      ]
+    },
+    {
+      "id": "JS06-10",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "currency",
+        "observed_amount_per_unit"
+      ]
+    },
+    {
+      "id": "JS06-11",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "remainder"
+      ]
+    },
+    {
+      "id": "JS06-12",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "row_label"
+      ]
+    },
+    {
+      "id": "JS06-13",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "scenario_price_usd"
+      ]
+    },
+    {
+      "id": "JS06-14",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "scenario_reduced_price_usd"
+      ]
+    },
+    {
+      "id": "JS06-15",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "_sample_row",
+        "discount_pct",
+        "parsed_discount"
+      ]
+    },
+    {
+      "id": "JS06-16",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "known_id_percentage"
+      ]
+    },
+    {
+      "id": "JS06-17",
+      "executed": true,
+      "result_rows": 227,
+      "result_columns": [
+        "review_row",
+        "rating",
+        "points_below_five"
+      ]
+    },
+    {
+      "id": "JS06-18",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "cost_share_pct"
+      ]
+    },
+    {
+      "id": "JS06-19",
+      "executed": true,
+      "result_rows": 202,
+      "result_columns": [
+        "sale_row",
+        "absolute_base_gap_inr"
+      ]
+    },
+    {
+      "id": "JS06-20",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "parsed_value"
+      ]
+    },
+    {
+      "id": "JS07-01",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "customer_id",
+        "customer_label"
+      ]
+    },
+    {
+      "id": "JS07-02",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "brand",
+        "brand_label"
+      ]
+    },
+    {
+      "id": "JS07-03",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "quantity_class"
+      ]
+    },
+    {
+      "id": "JS07-04",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "price_band"
+      ]
+    },
+    {
+      "id": "JS07-05",
+      "executed": true,
+      "result_rows": 230,
+      "result_columns": [
+        "review_row",
+        "rating_band"
+      ]
+    },
+    {
+      "id": "JS07-06",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "missing_ids",
+        "present_ids"
+      ]
+    },
+    {
+      "id": "JS07-07",
+      "executed": true,
+      "result_rows": 202,
+      "result_columns": [
+        "sale_row",
+        "net_amount",
+        "display_amount_inr"
+      ]
+    },
+    {
+      "id": "JS07-08",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "_sample_row",
+        "customer_id",
+        "nullable_customer_id"
+      ]
+    },
+    {
+      "id": "JS07-09",
+      "executed": true,
+      "result_rows": 259,
+      "result_columns": [
+        "payment_row",
+        "outcome_group"
+      ]
+    },
+    {
+      "id": "JS07-10",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "has_promotion"
+      ]
+    },
+    {
+      "id": "JS07-11",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "color_label"
+      ]
+    },
+    {
+      "id": "JS07-12",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "parseable",
+        "unparseable"
+      ]
+    },
+    {
+      "id": "JS07-13",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "discount_class"
+      ]
+    },
+    {
+      "id": "JS07-14",
+      "executed": true,
+      "result_rows": 200,
+      "result_columns": [
+        "customer_id",
+        "preferred_contact"
+      ]
+    },
+    {
+      "id": "JS07-15",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "comparison"
+      ]
+    },
+    {
+      "id": "JS07-16",
+      "executed": true,
+      "result_rows": 5,
+      "result_columns": [
+        "currency",
+        "cash_lines",
+        "card_lines"
+      ]
+    },
+    {
+      "id": "JS07-17",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "display_label"
+      ]
+    },
+    {
+      "id": "JS07-18",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "valid_rating_pct"
+      ]
+    },
+    {
+      "id": "JS07-19",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "ordinary_equal",
+        "null_safe_equal"
+      ]
+    },
+    {
+      "id": "JS07-20",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "period_label"
+      ]
+    },
+    {
+      "id": "JS08-01",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "sale_year",
+        "sale_month",
+        "sale_day"
+      ]
+    },
+    {
+      "id": "JS08-02",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "month_label"
+      ]
+    },
+    {
+      "id": "JS08-03",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "sale_date",
+        "seven_days_later"
+      ]
+    },
+    {
+      "id": "JS08-04",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "thirty_days_earlier"
+      ]
+    },
+    {
+      "id": "JS08-05",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "days_to_year_end"
+      ]
+    },
+    {
+      "id": "JS08-06",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "month_end"
+      ]
+    },
+    {
+      "id": "JS08-07",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "month_start"
+      ]
+    },
+    {
+      "id": "JS08-08",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "sale_quarter"
+      ]
+    },
+    {
+      "id": "JS08-09",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "sale_date",
+        "weekday_number"
+      ]
+    },
+    {
+      "id": "JS08-10",
+      "executed": true,
+      "result_rows": 189,
+      "result_columns": [
+        "sale_row",
+        "sale_date"
+      ]
+    },
+    {
+      "id": "JS08-11",
+      "executed": true,
+      "result_rows": 12,
+      "result_columns": [
+        "month_label",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS08-12",
+      "executed": true,
+      "result_rows": 7,
+      "result_columns": [
+        "registration_year",
+        "customers"
+      ]
+    },
+    {
+      "id": "JS08-13",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "product_age_days"
+      ]
+    },
+    {
+      "id": "JS08-14",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "launch_date",
+        "three_months_later"
+      ]
+    },
+    {
+      "id": "JS08-15",
+      "executed": true,
+      "result_rows": 39,
+      "result_columns": [
+        "store_id",
+        "opening_date"
+      ]
+    },
+    {
+      "id": "JS08-16",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "_sample_row",
+        "transaction_date",
+        "parsed_date"
+      ]
+    },
+    {
+      "id": "JS08-17",
+      "executed": true,
+      "result_rows": 114,
+      "result_columns": [
+        "sale_row",
+        "sale_date"
+      ]
+    },
+    {
+      "id": "JS08-18",
+      "executed": true,
+      "result_rows": 230,
+      "result_columns": [
+        "review_row",
+        "review_date",
+        "weekday_label"
+      ]
+    },
+    {
+      "id": "JS08-19",
+      "executed": true,
+      "result_rows": 20,
+      "result_columns": [
+        "sale_year",
+        "sale_quarter",
+        "currency",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS08-20",
+      "executed": true,
+      "result_rows": 0,
+      "result_columns": [
+        "customer_id",
+        "registration_date"
+      ]
+    },
+    {
+      "id": "JS09-01",
+      "executed": true,
+      "result_rows": 450,
+      "result_columns": [
+        "sale_row",
+        "product_id",
+        "product_name"
+      ]
+    },
+    {
+      "id": "JS09-02",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "store_id",
+        "store_name"
+      ]
+    },
+    {
+      "id": "JS09-03",
+      "executed": true,
+      "result_rows": 50,
+      "result_columns": [
+        "sale_row",
+        "product_id"
+      ]
+    },
+    {
+      "id": "JS09-04",
+      "executed": true,
+      "result_rows": 499,
+      "result_columns": [
+        "sale_row",
+        "sale_id",
+        "order_id",
+        "line_number",
+        "store_id",
+        "product_id",
+        "customer_id",
+        "quantity",
+        "unit_price",
+        "discount_pct",
+        "net_amount",
+        "currency",
+        "payment_method",
+        "promo_code",
+        "order_status",
+        "sale_date"
+      ]
+    },
+    {
+      "id": "JS09-05",
+      "executed": true,
+      "result_rows": 30,
+      "result_columns": [
+        "product_id",
+        "product_name"
+      ]
+    },
+    {
+      "id": "JS09-06",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS09-07",
+      "executed": true,
+      "result_rows": 181,
+      "result_columns": [
+        "store_id",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS09-08",
+      "executed": true,
+      "result_rows": 230,
+      "result_columns": [
+        "review_row",
+        "product_id",
+        "product_name",
+        "rating"
+      ]
+    },
+    {
+      "id": "JS09-09",
+      "executed": true,
+      "result_rows": 259,
+      "result_columns": [
+        "payment_row",
+        "order_id",
+        "sampled_sale_order"
+      ]
+    },
+    {
+      "id": "JS09-10",
+      "executed": true,
+      "result_rows": 213,
+      "result_columns": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "JS09-11",
+      "executed": true,
+      "result_rows": 2,
+      "result_columns": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "JS09-12",
+      "executed": true,
+      "result_rows": 500,
+      "result_columns": [
+        "sale_row",
+        "product_name",
+        "store_name"
+      ]
+    },
+    {
+      "id": "JS09-13",
+      "executed": true,
+      "result_rows": 18,
+      "result_columns": [
+        "country",
+        "currency",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS09-14",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "valid_reviews"
+      ]
+    },
+    {
+      "id": "JS09-15",
+      "executed": true,
+      "result_rows": 512,
+      "result_columns": [
+        "product_id",
+        "in_products",
+        "in_sales"
+      ]
+    },
+    {
+      "id": "JS09-16",
+      "executed": true,
+      "result_rows": 215,
+      "result_columns": [
+        "order_id",
+        "attempts"
+      ]
+    },
+    {
+      "id": "JS09-17",
+      "executed": true,
+      "result_rows": 32,
+      "result_columns": [
+        "review_row",
+        "product_id"
+      ]
+    },
+    {
+      "id": "JS09-18",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS09-19",
+      "executed": true,
+      "result_rows": 5,
+      "result_columns": [
+        "currency",
+        "joined_lines",
+        "observed_net"
+      ]
+    },
+    {
+      "id": "JS09-20",
+      "executed": true,
+      "result_rows": 5,
+      "result_columns": [
+        "store_a",
+        "store_b",
+        "country"
+      ]
+    },
+    {
+      "id": "JS10-01",
+      "executed": true,
+      "result_rows": 137,
+      "result_columns": [
+        "product_id",
+        "price_usd"
+      ]
+    },
+    {
+      "id": "JS10-02",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "product_id",
+        "price_usd"
+      ]
+    },
+    {
+      "id": "JS10-03",
+      "executed": true,
+      "result_rows": 2,
+      "result_columns": [
+        "sale_row",
+        "sale_date"
+      ]
+    },
+    {
+      "id": "JS10-04",
+      "executed": true,
+      "result_rows": 433,
+      "result_columns": [
+        "product_id",
+        "product_name"
+      ]
+    },
+    {
+      "id": "JS10-05",
+      "executed": true,
+      "result_rows": 30,
+      "result_columns": [
+        "product_id"
+      ]
+    },
+    {
+      "id": "JS10-06",
+      "executed": true,
+      "result_rows": 174,
+      "result_columns": [
+        "store_id",
+        "store_name"
+      ]
+    },
+    {
+      "id": "JS10-07",
+      "executed": true,
+      "result_rows": 71,
+      "result_columns": [
+        "product_id"
+      ]
+    },
+    {
+      "id": "JS10-08",
+      "executed": true,
+      "result_rows": 78,
+      "result_columns": [
+        "store_id",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS10-09",
+      "executed": true,
+      "result_rows": 57,
+      "result_columns": [
+        "sale_row",
+        "net_amount"
+      ]
+    },
+    {
+      "id": "JS10-10",
+      "executed": true,
+      "result_rows": 311,
+      "result_columns": [
+        "product_id",
+        "category",
+        "price_usd"
+      ]
+    },
+    {
+      "id": "JS10-11",
+      "executed": true,
+      "result_rows": 202,
+      "result_columns": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "JS10-12",
+      "executed": true,
+      "result_rows": 13,
+      "result_columns": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "JS10-13",
+      "executed": true,
+      "result_rows": 95,
+      "result_columns": [
+        "review_row",
+        "helpful_votes"
+      ]
+    },
+    {
+      "id": "JS10-14",
+      "executed": true,
+      "result_rows": 315,
+      "result_columns": [
+        "product_id"
+      ]
+    },
+    {
+      "id": "JS10-15",
+      "executed": true,
+      "result_rows": 5,
+      "result_columns": [
+        "currency",
+        "maximum_amount"
+      ]
+    },
+    {
+      "id": "JS10-16",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "products_in_large_categories"
+      ]
+    },
+    {
+      "id": "JS10-17",
+      "executed": true,
+      "result_rows": 108,
+      "result_columns": [
+        "customer_id",
+        "registration_date"
+      ]
+    },
+    {
+      "id": "JS10-18",
+      "executed": true,
+      "result_rows": 8,
+      "result_columns": [
+        "product_id",
+        "department",
+        "price_usd"
+      ]
+    },
+    {
+      "id": "JS10-19",
+      "executed": true,
+      "result_rows": 6,
+      "result_columns": [
+        "store_id"
+      ]
+    },
+    {
+      "id": "JS10-20",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "sale_lines",
+        "products"
+      ]
+    },
+    {
+      "id": "JS11-01",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "inr_lines"
+      ]
+    },
+    {
+      "id": "JS11-02",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "average_price_usd"
+      ]
+    },
+    {
+      "id": "JS11-03",
+      "executed": true,
+      "result_rows": 78,
+      "result_columns": [
+        "store_id",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS11-04",
+      "executed": true,
+      "result_rows": 178,
+      "result_columns": [
+        "product_id",
+        "average_rating"
+      ]
+    },
+    {
+      "id": "JS11-05",
+      "executed": true,
+      "result_rows": 453,
+      "result_columns": [
+        "product_id",
+        "gap_usd"
+      ]
+    },
+    {
+      "id": "JS11-06",
+      "executed": true,
+      "result_rows": 12,
+      "result_columns": [
+        "month_label",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS11-07",
+      "executed": true,
+      "result_rows": 213,
+      "result_columns": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "JS11-08",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "valid_reviews"
+      ]
+    },
+    {
+      "id": "JS11-09",
+      "executed": true,
+      "result_rows": 0,
+      "result_columns": []
+    },
+    {
+      "id": "JS11-10",
+      "executed": true,
+      "result_rows": 0,
+      "result_columns": []
+    },
+    {
+      "id": "JS11-11",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "difference_usd"
+      ]
+    },
+    {
+      "id": "JS11-12",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "cash_pct"
+      ]
+    },
+    {
+      "id": "JS11-13",
+      "executed": true,
+      "result_rows": 171,
+      "result_columns": [
+        "brand_key",
+        "products"
+      ]
+    },
+    {
+      "id": "JS11-14",
+      "executed": true,
+      "result_rows": 19,
+      "result_columns": [
+        "order_id",
+        "attempt_count"
+      ]
+    },
+    {
+      "id": "JS11-15",
+      "executed": true,
+      "result_rows": 5,
+      "result_columns": [
+        "store_id",
+        "observed_net_inr"
+      ]
+    },
+    {
+      "id": "JS11-16",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "quantity_class",
+        "sale_lines"
+      ]
+    },
+    {
+      "id": "JS11-17",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "min_lines",
+        "max_lines",
+        "average_lines"
+      ]
+    },
+    {
+      "id": "JS11-18",
+      "executed": true,
+      "result_rows": 51,
+      "result_columns": [
+        "currency",
+        "month_label",
+        "observed_net"
+      ]
+    },
+    {
+      "id": "JS11-19",
+      "executed": true,
+      "result_rows": 0,
+      "result_columns": []
+    },
+    {
+      "id": "JS11-20",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "below_100",
+        "at_least_100"
+      ]
+    },
+    {
+      "id": "JS12-01",
+      "executed": true,
+      "result_rows": 242,
+      "result_columns": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "JS12-02",
+      "executed": true,
+      "result_rows": 759,
+      "result_columns": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "JS12-03",
+      "executed": true,
+      "result_rows": 213,
+      "result_columns": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "JS12-04",
+      "executed": true,
+      "result_rows": 2,
+      "result_columns": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "JS12-05",
+      "executed": true,
+      "result_rows": 27,
+      "result_columns": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "JS12-06",
+      "executed": true,
+      "result_rows": 494,
+      "result_columns": [
+        "product_id"
+      ]
+    },
+    {
+      "id": "JS12-07",
+      "executed": true,
+      "result_rows": 148,
+      "result_columns": [
+        "product_id"
+      ]
+    },
+    {
+      "id": "JS12-08",
+      "executed": true,
+      "result_rows": 315,
+      "result_columns": [
+        "product_id"
+      ]
+    },
+    {
+      "id": "JS12-09",
+      "executed": true,
+      "result_rows": 31,
+      "result_columns": [
+        "product_id"
+      ]
+    },
+    {
+      "id": "JS12-10",
+      "executed": true,
+      "result_rows": 759,
+      "result_columns": [
+        "event_id",
+        "event_type"
+      ]
+    },
+    {
+      "id": "JS12-11",
+      "executed": true,
+      "result_rows": 18,
+      "result_columns": [
+        "country"
+      ]
+    },
+    {
+      "id": "JS12-12",
+      "executed": true,
+      "result_rows": 13,
+      "result_columns": [
+        "country"
+      ]
+    },
+    {
+      "id": "JS12-13",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "country"
+      ]
+    },
+    {
+      "id": "JS12-14",
+      "executed": true,
+      "result_rows": 93,
+      "result_columns": [
+        "sale_row",
+        "sale_date"
+      ]
+    },
+    {
+      "id": "JS12-15",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "rows_after_stack"
+      ]
+    },
+    {
+      "id": "JS12-16",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "rows_after_union"
+      ]
+    },
+    {
+      "id": "JS12-17",
+      "executed": true,
+      "result_rows": 150,
+      "result_columns": [
+        "product_id"
+      ]
+    },
+    {
+      "id": "JS12-18",
+      "executed": true,
+      "result_rows": 332,
+      "result_columns": [
+        "product_id"
+      ]
+    },
+    {
+      "id": "JS12-19",
+      "executed": true,
+      "result_rows": 10,
+      "result_columns": [
+        "order_id"
+      ]
+    },
+    {
+      "id": "JS12-20",
+      "executed": true,
+      "result_rows": 2,
+      "result_columns": [
+        "source_name",
+        "row_count"
+      ]
+    },
+    {
+      "id": "JS13-01",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "blank_customer_ids"
+      ]
+    },
+    {
+      "id": "JS13-02",
+      "executed": true,
+      "result_rows": 471,
+      "result_columns": [
+        "_sample_row",
+        "brand",
+        "cleaned_brand"
+      ]
+    },
+    {
+      "id": "JS13-03",
+      "executed": true,
+      "result_rows": 0,
+      "result_columns": [
+        "_sample_row",
+        "quantity"
+      ]
+    },
+    {
+      "id": "JS13-04",
+      "executed": true,
+      "result_rows": 0,
+      "result_columns": [
+        "_sample_row",
+        "net_amount"
+      ]
+    },
+    {
+      "id": "JS13-05",
+      "executed": true,
+      "result_rows": 0,
+      "result_columns": [
+        "_sample_row",
+        "transaction_date"
+      ]
+    },
+    {
+      "id": "JS13-06",
+      "executed": true,
+      "result_rows": 8,
+      "result_columns": [
+        "product_id",
+        "extract_count"
+      ]
+    },
+    {
+      "id": "JS13-07",
+      "executed": true,
+      "result_rows": 7,
+      "result_columns": [
+        "order_id",
+        "line_number",
+        "row_count"
+      ]
+    },
+    {
+      "id": "JS13-08",
+      "executed": true,
+      "result_rows": 464,
+      "result_columns": [
+        "sku",
+        "product_name",
+        "brand"
+      ]
+    },
+    {
+      "id": "JS13-09",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "raw_rows",
+        "distinct_raw_skus"
+      ]
+    },
+    {
+      "id": "JS13-10",
+      "executed": true,
+      "result_rows": 5,
+      "result_columns": [
+        "product_id",
+        "brand"
+      ]
+    },
+    {
+      "id": "JS13-11",
+      "executed": true,
+      "result_rows": 200,
+      "result_columns": [
+        "customer_id",
+        "cleaned_email",
+        "has_at_sign"
+      ]
+    },
+    {
+      "id": "JS13-12",
+      "executed": true,
+      "result_rows": 0,
+      "result_columns": [
+        "sale_row",
+        "quantity",
+        "unit_price",
+        "currency"
+      ]
+    },
+    {
+      "id": "JS13-13",
+      "executed": true,
+      "result_rows": 2,
+      "result_columns": [
+        "rating_quality",
+        "reviews"
+      ]
+    },
+    {
+      "id": "JS13-14",
+      "executed": true,
+      "result_rows": 10,
+      "result_columns": [
+        "country_text_key",
+        "stores"
+      ]
+    },
+    {
+      "id": "JS13-15",
+      "executed": true,
+      "result_rows": 0,
+      "result_columns": [
+        "_sample_row",
+        "sku",
+        "product_name"
+      ]
+    },
+    {
+      "id": "JS13-16",
+      "executed": true,
+      "result_rows": 463,
+      "result_columns": [
+        "product_id",
+        "color",
+        "cleaned_color"
+      ]
+    },
+    {
+      "id": "JS13-17",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "flagged_lines",
+        "flagged_pct"
+      ]
+    },
+    {
+      "id": "JS13-18",
+      "executed": true,
+      "result_rows": 7,
+      "result_columns": [
+        "product_id",
+        "price_usd",
+        "cost_usd"
+      ]
+    },
+    {
+      "id": "JS13-19",
+      "executed": true,
+      "result_rows": 0,
+      "result_columns": [
+        "product_id",
+        "rows_per_key"
+      ]
+    },
+    {
+      "id": "JS13-20",
+      "executed": true,
+      "result_rows": 1,
+      "result_columns": [
+        "accepted",
+        "rejected"
+      ]
+    },
+    {
+      "id": "JS14-01",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "row_number"
+      ]
+    },
+    {
+      "id": "JS14-02",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "store_row_number"
+      ]
+    },
+    {
+      "id": "JS14-03",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "customer_id",
+        "visit_number"
+      ]
+    },
+    {
+      "id": "JS14-04",
+      "executed": true,
+      "result_rows": 15,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount",
+        "amount_rank"
+      ]
+    },
+    {
+      "id": "JS14-05",
+      "executed": true,
+      "result_rows": 15,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount",
+        "amount_dense_rank"
+      ]
+    },
+    {
+      "id": "JS14-06",
+      "executed": true,
+      "result_rows": 6,
+      "result_columns": [
+        "order_id",
+        "amount",
+        "row_number",
+        "amount_rank",
+        "amount_dense_rank"
+      ]
+    },
+    {
+      "id": "JS14-07",
+      "executed": true,
+      "result_rows": 6,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount",
+        "rn"
+      ]
+    },
+    {
+      "id": "JS14-08",
+      "executed": true,
+      "result_rows": 7,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount",
+        "dr"
+      ]
+    },
+    {
+      "id": "JS14-09",
+      "executed": true,
+      "result_rows": 15,
+      "result_columns": [
+        "order_id",
+        "amount",
+        "global_amount_rank"
+      ]
+    },
+    {
+      "id": "JS14-10",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "product_id",
+        "quantity",
+        "quantity_rank"
+      ]
+    },
+    {
+      "id": "JS14-11",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount",
+        "previous_amount"
+      ]
+    },
+    {
+      "id": "JS14-12",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount",
+        "next_amount"
+      ]
+    },
+    {
+      "id": "JS14-13",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount_change"
+      ]
+    },
+    {
+      "id": "JS14-14",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "customer_id",
+        "sale_date",
+        "previous_visit_date"
+      ]
+    },
+    {
+      "id": "JS14-15",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "customer_id",
+        "days_since_previous_visit"
+      ]
+    },
+    {
+      "id": "JS14-16",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "customer_id",
+        "next_visit_date",
+        "days_to_next_visit"
+      ]
+    },
+    {
+      "id": "JS14-17",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount_two_rows_back"
+      ]
+    },
+    {
+      "id": "JS14-18",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount_two_rows_ahead"
+      ]
+    },
+    {
+      "id": "JS14-19",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "previous_or_zero"
+      ]
+    },
+    {
+      "id": "JS14-20",
+      "executed": true,
+      "result_rows": 6,
+      "result_columns": [
+        "customer_id",
+        "order_id",
+        "sale_date"
+      ]
+    },
+    {
+      "id": "JS14-21",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount",
+        "running_amount"
+      ]
+    },
+    {
+      "id": "JS14-22",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "customer_id",
+        "customer_running_amount"
+      ]
+    },
+    {
+      "id": "JS14-23",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "product_id",
+        "running_quantity"
+      ]
+    },
+    {
+      "id": "JS14-24",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "running_order_count"
+      ]
+    },
+    {
+      "id": "JS14-25",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "running_average"
+      ]
+    },
+    {
+      "id": "JS14-26",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "three_row_average"
+      ]
+    },
+    {
+      "id": "JS14-27",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "two_row_sum"
+      ]
+    },
+    {
+      "id": "JS14-28",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "forward_three_row_sum"
+      ]
+    },
+    {
+      "id": "JS14-29",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "running_minimum"
+      ]
+    },
+    {
+      "id": "JS14-30",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "running_maximum"
+      ]
+    },
+    {
+      "id": "JS14-31",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount",
+        "store_total"
+      ]
+    },
+    {
+      "id": "JS14-32",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount",
+        "store_average"
+      ]
+    },
+    {
+      "id": "JS14-33",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "store_orders",
+        "known_amount_orders"
+      ]
+    },
+    {
+      "id": "JS14-34",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "store_amount_share_pct"
+      ]
+    },
+    {
+      "id": "JS14-35",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "difference_from_store_average"
+      ]
+    },
+    {
+      "id": "JS14-36",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "first_order_amount"
+      ]
+    },
+    {
+      "id": "JS14-37",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "final_order_amount"
+      ]
+    },
+    {
+      "id": "JS14-38",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "second_order_amount"
+      ]
+    },
+    {
+      "id": "JS14-39",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "final_known_amount"
+      ]
+    },
+    {
+      "id": "JS14-40",
+      "executed": true,
+      "result_rows": 15,
+      "result_columns": [
+        "order_id",
+        "amount",
+        "amount_bucket"
+      ]
+    },
+    {
+      "id": "JS14-41",
+      "executed": true,
+      "result_rows": 15,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount",
+        "store_bucket"
+      ]
+    },
+    {
+      "id": "JS14-42",
+      "executed": true,
+      "result_rows": 15,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount",
+        "amount_percent_rank"
+      ]
+    },
+    {
+      "id": "JS14-43",
+      "executed": true,
+      "result_rows": 15,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount",
+        "cumulative_fraction"
+      ]
+    },
+    {
+      "id": "JS14-44",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "amount"
+      ]
+    },
+    {
+      "id": "JS14-45",
+      "executed": true,
+      "result_rows": 3,
+      "result_columns": [
+        "store_id",
+        "order_id",
+        "sale_date",
+        "amount"
+      ]
+    },
+    {
+      "id": "JS14-46",
+      "executed": true,
+      "result_rows": 15,
+      "result_columns": [
+        "store_id",
+        "sale_date",
+        "daily_amount",
+        "previous_observed_day_amount"
+      ]
+    },
+    {
+      "id": "JS14-47",
+      "executed": true,
+      "result_rows": 6,
+      "result_columns": [
+        "store_id",
+        "month_start",
+        "monthly_amount",
+        "previous_month_amount",
+        "change_pct"
+      ]
+    },
+    {
+      "id": "JS14-48",
+      "executed": true,
+      "result_rows": 6,
+      "result_columns": [
+        "order_id",
+        "sale_date",
+        "rows_total",
+        "range_total"
+      ]
+    },
+    {
+      "id": "JS14-49",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "sale_date",
+        "three_calendar_date_amount"
+      ]
+    },
+    {
+      "id": "JS14-50",
+      "executed": true,
+      "result_rows": 16,
+      "result_columns": [
+        "order_id",
+        "store_id",
+        "store_orders",
+        "store_amount"
+      ]
+    }
+  ],
+  "spark_executed": true,
+  "scope": "Notebook structure, setup execution and reference-query execution; this does not mark unattempted learner answers correct.",
+  "spark_version": "4.3.0",
+  "passed": true
+}

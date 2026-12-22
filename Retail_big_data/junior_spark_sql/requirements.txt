@@ -1,0 +1,4 @@
+# Verification environment: Python 3.12.3 and Java 21.
+pyspark==4.3.0
+nbformat==5.11.1
+ipykernel>=6.29,<8

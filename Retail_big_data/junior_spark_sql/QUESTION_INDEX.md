@@ -1,0 +1,341 @@
+# Question index
+All 310 prompts are in English. Each topic has a separate notebook.
+Use the notebook order below. Reference answers are optional in `support/curriculum.py`; keep that file closed on the first attempt.
+
+## [SELECT, aliases, DISTINCT, sorting and LIMIT](01_select_sort_distinct.ipynb) — 20 questions
+- **JS01-01:** Show sale_row, order_id and product_id for the first 10 sample rows, ordered by sale_row.
+- **JS01-02:** List product_id and product_name for the first 15 products by product_id.
+- **JS01-03:** Display every column for the first five stores by store_id.
+- **JS01-04:** Rename product_id to sku and price_usd to catalogue_price in a product listing.
+- **JS01-05:** List the distinct currency values observed in sales, including NULL if present.
+- **JS01-06:** List distinct combinations of currency and payment_method in sales.
+- **JS01-07:** List the distinct product categories in alphabetical order.
+- **JS01-08:** Show the 10 highest USD product prices with product_id; break ties by product_id ascending and put NULL prices last.
+- **JS01-09:** Show the 10 lowest USD product costs with product_id; put NULL costs last and break ties by product_id.
+- **JS01-10:** List stores ordered first by country, then by city, then by store_id.
+- **JS01-11:** Show the 10 most recent dated sale lines with sale_row; use sale_row as the ascending tie-breaker and put NULL dates last.
+- **JS01-12:** Show the 10 earliest dated reviews with review_row; put NULL dates last and break ties by review_row.
+- **JS01-13:** List the distinct store types.
+- **JS01-14:** List the distinct customer segments without normalizing their spelling.
+- **JS01-15:** Select quantity and unit_price and add a calculated column called base_amount for each sale line.
+- **JS01-16:** Show product_id with a constant text column named price_currency containing USD.
+- **JS01-17:** List distinct sale years using YEAR(sale_date), in ascending order with NULL last.
+- **JS01-18:** Show product_id and product_name as item_id and item_name, sorted by item_name then item_id.
+- **JS01-19:** Show 12 customers ordered by registration_date ascending with NULL last, then customer_id.
+- **JS01-20:** List distinct combinations of order_status and currency from sales, sorted by both columns.
+
+## [WHERE and logical filters](02_where_filters.ipynb) — 20 questions
+- **JS02-01:** Return sale lines whose currency is INR.
+- **JS02-02:** Return completed sale lines with quantity greater than two.
+- **JS02-03:** Find products with price_usd between 20 and 100, including both endpoints.
+- **JS02-04:** Return stores whose raw country value is IN or US.
+- **JS02-05:** Return payments with status FAILED or PENDING.
+- **JS02-06:** Find sales whose customer_id is NULL.
+- **JS02-07:** Find products with a non-NULL price_usd.
+- **JS02-08:** Find products whose product_name contains the exact text Pro.
+- **JS02-09:** Return stores whose store_id begins with ST-00.
+- **JS02-10:** Return sales dated from 2025-01-01 through 2025-03-31 inclusive.
+- **JS02-11:** Return INR sales paid by either CASH or CARD.
+- **JS02-12:** Find products whose status is not ACTIVE; exclude NULL statuses.
+- **JS02-13:** Find sale lines with quantity zero or negative.
+- **JS02-14:** Return reviews with rating from one through five.
+- **JS02-15:** Find reviews whose rating is NULL, below one, or above five.
+- **JS02-16:** Find products whose price_usd is greater than cost_usd.
+- **JS02-17:** Return sales with a known promo_code.
+- **JS02-18:** Return customers whose raw segment is Premium and raw status is ACTIVE.
+- **JS02-19:** Find non-NULL product prices outside the inclusive range 10 to 500.
+- **JS02-20:** Find sales with a non-NULL quantity and either a missing unit_price or a missing net_amount.
+
+## [Aggregate functions](03_aggregate_functions.ipynb) — 20 questions
+- **JS03-01:** Count every sale line in the practice sample.
+- **JS03-02:** Count sale lines with a non-NULL customer_id.
+- **JS03-03:** Count distinct non-NULL customer_id values in sales.
+- **JS03-04:** Find the minimum and maximum non-NULL product price_usd.
+- **JS03-05:** Find the average non-NULL product price_usd, rounded to two decimals.
+- **JS03-06:** Sum parseable net_amount for INR sale lines only.
+- **JS03-07:** Sum all non-NULL quantity values in sales, including zero or negative values.
+- **JS03-08:** Find the earliest and latest valid sale_date.
+- **JS03-09:** Count products with product_status ACTIVE.
+- **JS03-10:** Count distinct raw countries represented in stores.
+- **JS03-11:** Find average review rating using only ratings from one through five.
+- **JS03-12:** Find the maximum helpful_votes value among review rows.
+- **JS03-13:** Count SUCCESS payment attempts, preserving multiple attempts for an order.
+- **JS03-14:** Count distinct order_id values represented in sales.
+- **JS03-15:** Find the average non-NULL discount_pct in sales, rounded to two decimals.
+- **JS03-16:** Count sale lines whose parsed quantity is NULL.
+- **JS03-17:** Return total review rows and non-NULL rating rows in one summary.
+- **JS03-18:** Sum price_usd minus cost_usd across products where both values are known.
+- **JS03-19:** Find minimum, maximum and average positive sale quantity.
+- **JS03-20:** Count distinct product_id values observed in sale lines.
+
+## [GROUP BY and HAVING](04_group_by_having.ipynb) — 20 questions
+- **JS04-01:** Count sale lines for each currency, keeping the NULL currency group.
+- **JS04-02:** Sum observed net_amount for each non-NULL currency.
+- **JS04-03:** Count sale lines for each store_id and currency.
+- **JS04-04:** Count products in each raw category.
+- **JS04-05:** Find the average price_usd in each category, rounded to two decimals.
+- **JS04-06:** Count stores in each raw country.
+- **JS04-07:** Count payment attempts by payment_status.
+- **JS04-08:** Count reviews for each product_id.
+- **JS04-09:** Find average valid rating per product_id; use ratings one through five only.
+- **JS04-10:** List stores with at least three observed sale lines.
+- **JS04-11:** List categories with more than 10 products.
+- **JS04-12:** Show non-NULL currency groups whose observed net_amount total exceeds 1000.
+- **JS04-13:** Count distinct sales customer IDs per store, ignoring NULL customer IDs.
+- **JS04-14:** Count customers by raw country and raw segment.
+- **JS04-15:** Count sale lines for each non-NULL sale_date, ordered chronologically.
+- **JS04-16:** Show the five product IDs with the most sale lines; break ties by product_id.
+- **JS04-17:** List product IDs with at least two valid ratings and average valid rating at least four.
+- **JS04-18:** Count sale lines by payment_method and currency.
+- **JS04-19:** Find minimum and maximum price_usd for each department.
+- **JS04-20:** Count orders with more than one sale line in the sample; return order_id and line_count.
+
+## [String functions](05_string_functions.ipynb) — 20 questions
+- **JS05-01:** Show each product brand together with its trimmed version.
+- **JS05-02:** Show customer email values in lowercase.
+- **JS05-03:** Show store city names in uppercase.
+- **JS05-04:** Return product names with their character lengths.
+- **JS05-05:** Create a product_label by joining product_id, a space-hyphen-space separator and product_name.
+- **JS05-06:** Extract the first three characters of each store_id.
+- **JS05-07:** Extract the final four characters of each product_id.
+- **JS05-08:** Replace each hyphen in product_id with an underscore.
+- **JS05-09:** Create a store_label from store_id and trimmed city, separated by a colon.
+- **JS05-10:** Remove non-digit characters from customer phone strings while keeping the original value.
+- **JS05-11:** Show the text after the first at-sign in each customer email; return NULL when there is no at-sign.
+- **JS05-12:** Trim review text and show its length before and after trimming.
+- **JS05-13:** Find products whose names contain pro regardless of letter case.
+- **JS05-14:** Extract the numeric-looking part after the first hyphen of product_id as text.
+- **JS05-15:** Left-pad the text sale_row with zeroes to a width of six characters.
+- **JS05-16:** Show customer full_name in title case after trimming whitespace.
+- **JS05-17:** Collapse repeated whitespace in product_name to one space, then trim it.
+- **JS05-18:** Find customer email strings containing at least one space.
+- **JS05-19:** Count words in each nonblank trimmed product_name by splitting on whitespace.
+- **JS05-20:** Create a lowercase category_key with spaces replaced by underscores after trimming.
+
+## [Numbers, arithmetic and safe casting](06_numbers_and_casting.ipynb) — 20 questions
+- **JS06-01:** Show raw quantity and its safely parsed integer value for each raw sale row.
+- **JS06-02:** Parse raw unit_price as DECIMAL(18,2), keeping the raw text.
+- **JS06-03:** Calculate quantity times unit_price as base_amount for positive-quantity INR lines.
+- **JS06-04:** Calculate the undiscounted base amount minus a line discount using discount_pct, for INR lines.
+- **JS06-05:** Find price_usd minus cost_usd for every product.
+- **JS06-06:** Calculate product catalogue margin percentage as 100 times (price minus cost) divided by price; use NULL when price is zero.
+- **JS06-07:** Show the absolute value of each sale quantity without changing the source column.
+- **JS06-08:** Round each non-NULL product price_usd to a whole dollar.
+- **JS06-09:** Show the floor and ceiling of each product price_usd.
+- **JS06-10:** Compute net_amount divided by quantity for each sale line, using NULL when quantity is zero.
+- **JS06-11:** Show the remainder when sale_row is divided by two.
+- **JS06-12:** Convert sale_row to STRING and concatenate it with the prefix ROW-.
+- **JS06-13:** Compute a hypothetical product price after a 10 percent increase, rounded to two decimals.
+- **JS06-14:** Compute a hypothetical product price after a flat USD 5 reduction, without clamping negative results.
+- **JS06-15:** Parse raw discount_pct as DECIMAL(8,2) and retain the original text.
+- **JS06-16:** Calculate the percentage of sales with a non-NULL customer_id.
+- **JS06-17:** For each valid rating, calculate its distance from the maximum valid rating of five.
+- **JS06-18:** Compute product cost_usd as a percentage of price_usd, rounded to one decimal.
+- **JS06-19:** For INR sale lines, show the absolute difference between net_amount and quantity times unit_price.
+- **JS06-20:** Convert the literal text bad-number to DECIMAL(10,2) safely and show that its result is NULL.
+
+## [NULL handling and CASE expressions](07_nulls_and_case.ipynb) — 20 questions
+- **JS07-01:** Show customer_id on each sale line, replacing SQL NULL with the display label GUEST.
+- **JS07-02:** Show product brands with blank or whitespace-only brands displayed as UNKNOWN.
+- **JS07-03:** Label quantities as MISSING, NON_POSITIVE or POSITIVE.
+- **JS07-04:** Label product prices as MISSING, LOW below USD 50, MEDIUM from USD 50 to below 200, or HIGH otherwise.
+- **JS07-05:** Label review ratings as INVALID when missing or outside 1–5, LOW for 1–2, MID for 3, and HIGH for 4–5.
+- **JS07-06:** Count missing and present customer_id sale lines in one query.
+- **JS07-07:** For INR sale lines, create a demonstration amount column that displays zero for missing net_amount.
+- **JS07-08:** Convert blank raw customer_id strings to SQL NULL after trimming.
+- **JS07-09:** Label payment attempts SUCCESSFUL for SUCCESS and OTHER for every other status, including NULL.
+- **JS07-10:** Flag each sale line with an integer one when promo_code is present and zero otherwise.
+- **JS07-11:** Show product_id and a color label that uses UNSPECIFIED for blank or SQL NULL colors.
+- **JS07-12:** Count parseable and unparseable raw quantity values in separate columns.
+- **JS07-13:** Classify discounts as MISSING, ZERO, VALID_POSITIVE from above zero through 100, or OUT_OF_RANGE.
+- **JS07-14:** Return the first available nonblank customer contact, preferring email over phone.
+- **JS07-15:** Classify product price/cost pairs as UNKNOWN, BELOW_COST, EQUAL or ABOVE_COST.
+- **JS07-16:** Count CASH and CARD sale lines separately for each currency.
+- **JS07-17:** For each product, return a label using product_name, then brand, then product_id when earlier values are blank or SQL NULL.
+- **JS07-18:** Calculate the share of review rows with a valid rating from one through five.
+- **JS07-19:** Show how equality and null-safe equality differ for two SQL NULL string literals.
+- **JS07-20:** Classify parsed sale dates as MISSING, FIRST_HALF before 2025-07-01, or SECOND_HALF otherwise.
+
+## [Dates and calendar functions](08_date_functions.ipynb) — 20 questions
+- **JS08-01:** Show the year, month number and day of month for each sale_date.
+- **JS08-02:** Format each sale_date as yyyy-MM.
+- **JS08-03:** Add seven calendar days to each sale_date.
+- **JS08-04:** Subtract 30 calendar days from each sale_date.
+- **JS08-05:** Find days from each sale_date through the fixed date 2025-12-31.
+- **JS08-06:** Return the last calendar day of the sale month.
+- **JS08-07:** Return the first calendar day of each sale month as a DATE.
+- **JS08-08:** Show the calendar quarter for each valid sale_date.
+- **JS08-09:** Show Spark's day-of-week number for each sale_date.
+- **JS08-10:** Return only Saturday and Sunday sale lines.
+- **JS08-11:** Count observed sale lines by calendar month in 2025.
+- **JS08-12:** Count customer registrations by year, excluding missing registration dates.
+- **JS08-13:** Calculate whole-day product age at the fixed cutoff 2026-09-15.
+- **JS08-14:** Move each product launch_date forward by three calendar months.
+- **JS08-15:** Find stores opened before 2020-01-01.
+- **JS08-16:** Safely parse the first 10 characters of each raw transaction_date as a date.
+- **JS08-17:** Return sale lines dated in the half-open interval from 2025-04-01 inclusive to 2025-07-01 exclusive.
+- **JS08-18:** Show review dates with a three-letter weekday label.
+- **JS08-19:** Count sale lines by quarter and currency for non-NULL dates.
+- **JS08-20:** Find customers registered in the inclusive 30-day period 2025-12-02 through 2025-12-31.
+
+## [Joins and row-count control](09_joins.ipynb) — 20 questions
+- **JS09-01:** Attach product_name to each sale line that has an exact product_id match.
+- **JS09-02:** Attach store_name to every sale line, preserving unmatched sale lines.
+- **JS09-03:** List sale lines with no exact product_id match in products.
+- **JS09-04:** List sale lines with a matching store but return only sales columns.
+- **JS09-05:** List products with no sale line in the practice sample.
+- **JS09-06:** Count observed sale lines per product, including products with zero lines.
+- **JS09-07:** Count observed sale lines per store, including zero-sale stores.
+- **JS09-08:** Show each review with product_name when its product_id is known in products.
+- **JS09-09:** Join distinct sales order IDs to payment attempts, preserving all attempts.
+- **JS09-10:** List sale order IDs that have at least one payment attempt.
+- **JS09-11:** List sale order IDs that have no payment attempt in this sample.
+- **JS09-12:** Attach product_name and store_name to every sale line using two LEFT JOINs.
+- **JS09-13:** Count joined sale lines by the store's raw country and sales currency, using exact store matches.
+- **JS09-14:** Calculate valid review counts per product and attach them to every product, using zero when absent.
+- **JS09-15:** Make a full list of product IDs seen in either products or sales, with boolean flags for presence in each.
+- **JS09-16:** Attach the number of payment attempts to every distinct sampled sales order.
+- **JS09-17:** Return reviews with no exact product match in products.
+- **JS09-18:** Return every product using a RIGHT JOIN from sales and count its matching sale lines.
+- **JS09-19:** For each known currency, sum observed sale net_amount after attaching unique product names; verify that the LEFT JOIN does not increase the eligible line count.
+- **JS09-20:** Return the five store pairs with equal raw country values and different IDs, keeping each pair only once.
+
+## [Subqueries and EXISTS](10_subqueries.ipynb) — 20 questions
+- **JS10-01:** Find products priced above the overall average non-NULL product price_usd.
+- **JS10-02:** Find all products tied for the maximum price_usd.
+- **JS10-03:** Find all sale lines on the earliest non-NULL sale_date in the sample.
+- **JS10-04:** List products appearing in at least one sale line using IN.
+- **JS10-05:** List products with no sample sale using NOT EXISTS.
+- **JS10-06:** List stores with at least one completed sale line using EXISTS.
+- **JS10-07:** Find products with at least one valid five-star review in the sample.
+- **JS10-08:** Find stores with more observed sale lines than the average observed store line count.
+- **JS10-09:** Find INR sale lines whose net_amount exceeds the average non-NULL INR net_amount.
+- **JS10-10:** Return product IDs whose price_usd is below the average price in their own exact category.
+- **JS10-11:** List distinct sampled sales orders with at least one SUCCESS payment attempt.
+- **JS10-12:** List sampled sales orders with no SUCCESS payment attempt using NOT EXISTS.
+- **JS10-13:** Find reviews with helpful_votes above the overall average non-NULL helpful_votes.
+- **JS10-14:** Find products not present in non-NULL review product IDs using NOT IN.
+- **JS10-15:** Return each known sales currency with its maximum net_amount using a derived table.
+- **JS10-16:** Count products whose category has at least five products.
+- **JS10-17:** Find customers registered after the average registration year in the sample.
+- **JS10-18:** Find products at the minimum known price within their exact department.
+- **JS10-19:** List store IDs from sales whose raw store country is US.
+- **JS10-20:** Return a summary with the sample sale-line count and the product-table row count using two scalar subqueries.
+
+## [CTEs and temporary views](11_ctes_and_temp_views.ipynb) — 20 questions
+- **JS11-01:** Use a CTE named inr_sales to count INR sale lines.
+- **JS11-02:** Use a CTE to select products with known prices, then calculate their average price_usd.
+- **JS11-03:** Use a CTE to count sale lines per store, then keep stores with at least three lines.
+- **JS11-04:** Build one CTE for valid reviews and a second for per-product average rating.
+- **JS11-05:** Use a CTE to calculate product price/cost gaps, then keep positive gaps.
+- **JS11-06:** Use a CTE to create sale month labels, then count sale lines per label.
+- **JS11-07:** Use separate CTEs for sales order IDs and payment order IDs, then return their common IDs.
+- **JS11-08:** Use a CTE to summarize valid review counts per product and LEFT JOIN it to products.
+- **JS11-09:** Create a session-only temporary view named junior_active_products containing ACTIVE products.
+- **JS11-10:** Create a session-only temporary view named junior_valid_reviews containing ratings from one through five.
+- **JS11-11:** Use a CTE for the overall average price and CROSS JOIN its single row to products, showing each product's difference from the average.
+- **JS11-12:** Use two CTEs to count CASH sale lines and all sale lines, then calculate the CASH percentage.
+- **JS11-13:** Use a CTE to trim and lowercase raw product brands, then count products per normalized brand.
+- **JS11-14:** Use a CTE for payment-attempt counts per order and return orders with at least two attempts.
+- **JS11-15:** Use a CTE to calculate observed INR amounts per store and list the top five stores, breaking ties by store_id.
+- **JS11-16:** Use a CTE to label quantities MISSING, NON_POSITIVE or POSITIVE, then count each class.
+- **JS11-17:** Use a CTE for store-level line counts, then find their minimum, maximum and average.
+- **JS11-18:** Use a CTE to sum known-amount sale lines per non-NULL currency and month.
+- **JS11-19:** Create a session-only temporary view junior_store_line_counts with one count per observed store_id.
+- **JS11-20:** Use two CTEs to separate products below USD 100 from products at or above USD 100, then return the two group counts in one row.
+
+## [UNION, INTERSECT and EXCEPT](12_set_operations.ipynb) — 20 questions
+- **JS12-01:** List order IDs present in either sales or payments, removing duplicates.
+- **JS12-02:** Stack every sales order_id and payment order_id without removing repeated values.
+- **JS12-03:** List order IDs present in both sales and payments.
+- **JS12-04:** List order IDs present in sales but absent from payments.
+- **JS12-05:** List order IDs present in payments but absent from sales.
+- **JS12-06:** List product IDs present in either products or reviews.
+- **JS12-07:** List product IDs present in both products and reviews.
+- **JS12-08:** List products that have no review product_id in the sample using EXCEPT.
+- **JS12-09:** List review product IDs absent from products using EXCEPT.
+- **JS12-10:** Stack sale and payment IDs as event_id with an event_type label, preserving all rows.
+- **JS12-11:** List distinct raw country strings appearing in stores or customers.
+- **JS12-12:** List raw country strings occurring in both stores and customers.
+- **JS12-13:** List raw country strings present in stores but absent from customers.
+- **JS12-14:** Combine January and February dated sale rows with UNION ALL and preserve sale_row.
+- **JS12-15:** Stack two identical two-row literal tables using UNION ALL and count the result rows.
+- **JS12-16:** Combine those same four literal rows using UNION instead and count the distinct rows.
+- **JS12-17:** List product IDs sold in the sample and also reviewed in the sample.
+- **JS12-18:** List product IDs sold in the sample but not reviewed in the sample.
+- **JS12-19:** Build a distinct combined order-ID list and return its first 10 IDs alphabetically.
+- **JS12-20:** Stack one count row for sales and one for payments with source_name and row_count.
+
+## [Basic data cleaning and duplicate checks](13_basic_data_cleaning.ipynb) — 20 questions
+- **JS13-01:** Count raw sale rows with a blank or whitespace-only customer_id.
+- **JS13-02:** Normalize raw product brands to SQL NULL for these case-insensitive trimmed markers: empty text, null, n/a, unknown.
+- **JS13-03:** Find nonblank raw sale quantities that cannot be parsed as integers.
+- **JS13-04:** Find raw net_amount strings that are nonblank and fail DECIMAL(18,2) parsing.
+- **JS13-05:** Find raw transaction_date values whose first 10 trimmed characters do not parse as a DATE.
+- **JS13-06:** Find repeated raw product SKU values and their extract counts.
+- **JS13-07:** Find repeated sampled sale business keys using order_id and line_number.
+- **JS13-08:** Remove exact duplicates from the projection of raw SKU, product_name and brand.
+- **JS13-09:** Compare total raw product rows with distinct raw SKU count in one summary.
+- **JS13-10:** Find products whose trimmed brand is empty.
+- **JS13-11:** Create a lowercase trimmed email column and a simple flag for whether it contains an at-sign.
+- **JS13-12:** Find sale lines with missing parsed quantity, missing unit_price or missing currency.
+- **JS13-13:** Count review rows in VALID, MISSING or OUT_OF_RANGE rating classes.
+- **JS13-14:** Normalize raw store country strings by trimming and uppercasing, then count records per resulting string.
+- **JS13-15:** Find raw product rows with leading or trailing whitespace in product_name.
+- **JS13-16:** Create a cleaned product color column using NULL for blank text and the literal marker null, case insensitively.
+- **JS13-17:** Report the total and percentage of sale lines with invalid or missing quantity, where invalid means quantity <= 0.
+- **JS13-18:** Find known product prices below zero or known costs below zero.
+- **JS13-19:** Check whether the prepared products view has duplicate product_id keys by returning only duplicated keys.
+- **JS13-20:** Return the row counts of accepted and rejected raw quantities, defining accepted as parseable integers greater than zero.
+
+## [Window functions: 50 gradual exercises](14_window_functions.ipynb) — 50 questions
+- **JS14-01:** Number all 16 orders chronologically by sale_date then order_id.
+- **JS14-02:** Number orders separately inside each store by sale_date then order_id.
+- **JS14-03:** Number each customer's visits chronologically, breaking same-day ties by order_id.
+- **JS14-04:** Rank known order amounts from largest to smallest inside each store, leaving gaps after ties.
+- **JS14-05:** Assign dense ranks to known order amounts inside each store, highest first.
+- **JS14-06:** Show ROW_NUMBER, RANK and DENSE_RANK side by side for known amounts in S1, highest first.
+- **JS14-07:** Return exactly the top two known-amount orders per store, breaking amount ties by order_id.
+- **JS14-08:** Return every order belonging to the top two distinct known amounts per store, including ties.
+- **JS14-09:** Rank all known order amounts globally in descending order, preserving ties.
+- **JS14-10:** Rank order quantities inside each product_id, highest first, preserving ties.
+- **JS14-11:** Show the previous order amount within each store, chronologically by sale_date and order_id.
+- **JS14-12:** Show the next order amount within each store using the same chronological order.
+- **JS14-13:** Show amount minus previous order amount inside each store.
+- **JS14-14:** Show each customer's previous visit date.
+- **JS14-15:** Calculate whole-day gaps between successive visits for each customer.
+- **JS14-16:** Show each customer's next visit date and the days until that visit.
+- **JS14-17:** Show the order amount two rows before each order within its store.
+- **JS14-18:** Show the order amount two rows after each order within its store.
+- **JS14-19:** Show previous order amount per store with default zero when no previous row exists, keeping actual NULL values otherwise.
+- **JS14-20:** Return each customer's first visit only, using sale_date then order_id to break ties.
+- **JS14-21:** Calculate a running INR amount total per store by sale_date then order_id.
+- **JS14-22:** Calculate each customer's cumulative known INR amount in visit order.
+- **JS14-23:** Calculate cumulative quantity per product in chronological order.
+- **JS14-24:** Calculate the running number of orders per store.
+- **JS14-25:** Calculate a running average of known order amounts per store, rounded to two decimals.
+- **JS14-26:** Calculate a moving average over the current and previous two ordered rows inside each store.
+- **JS14-27:** Calculate a moving sum over the current and previous one ordered row per store.
+- **JS14-28:** Calculate the sum of the current and next two ordered row amounts per store.
+- **JS14-29:** Show the lowest known amount seen so far inside each store.
+- **JS14-30:** Show the highest known amount seen so far inside each store.
+- **JS14-31:** Attach each store's full-partition known INR amount total to every order.
+- **JS14-32:** Attach each store's average known amount to every order.
+- **JS14-33:** Attach the total number of orders and number of known amounts for each store to every order.
+- **JS14-34:** Calculate each order's percentage share of its store's known INR amount total.
+- **JS14-35:** Calculate each order amount minus its store's average known amount.
+- **JS14-36:** Attach each store's first chronological order amount to every order.
+- **JS14-37:** Attach each store's final chronological order amount to every order, respecting NULLs.
+- **JS14-38:** Attach each store's second chronological order amount to every order.
+- **JS14-39:** Attach each store's final known chronological amount to every order, ignoring NULL amounts.
+- **JS14-40:** Split all known-amount orders into four roughly equal buckets, highest amount first, breaking ties by order_id.
+- **JS14-41:** Split known-amount orders into two roughly equal buckets separately within each store.
+- **JS14-42:** Calculate PERCENT_RANK of known amounts from lowest to highest separately inside each store.
+- **JS14-43:** Calculate CUME_DIST of known amounts from lowest to highest inside each store.
+- **JS14-44:** Create an exercise CTE containing window_sales plus an exact second copy of W01, then keep one row per order_id using ROW_NUMBER.
+- **JS14-45:** Return each store's latest order, breaking same-day ties by order_id descending.
+- **JS14-46:** Sum known amounts by store and observed sale_date, then show the previous observed day's total.
+- **JS14-47:** Sum known amounts by store and month, then calculate percentage change from the preceding observed month.
+- **JS14-48:** Show ROWS and RANGE cumulative sums side by side for S1, using sale_date and order_id for ROWS but sale_date alone for RANGE.
+- **JS14-49:** Calculate known amount totals for the current calendar date and preceding two calendar dates inside each store.
+- **JS14-50:** Use one named window to attach both store order count and store known amount total to every order.

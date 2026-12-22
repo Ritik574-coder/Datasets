@@ -1,0 +1,100 @@
+{
+  "checked_at_utc": "2026-12-22T09:17:12.296865+00:00",
+  "python": "3.12.3",
+  "notebooks": [
+    {
+      "file": "01_select_sort_distinct.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true
+    },
+    {
+      "file": "02_where_filters.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true
+    },
+    {
+      "file": "03_aggregate_functions.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true
+    },
+    {
+      "file": "04_group_by_having.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true
+    },
+    {
+      "file": "05_string_functions.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true
+    },
+    {
+      "file": "06_numbers_and_casting.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true
+    },
+    {
+      "file": "07_nulls_and_case.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true
+    },
+    {
+      "file": "08_date_functions.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true
+    },
+    {
+      "file": "09_joins.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true
+    },
+    {
+      "file": "10_subqueries.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true
+    },
+    {
+      "file": "11_ctes_and_temp_views.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true
+    },
+    {
+      "file": "12_set_operations.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true
+    },
+    {
+      "file": "13_basic_data_cleaning.ipynb",
+      "question_count": 20,
+      "format_valid": true,
+      "blank_answers": true
+    },
+    {
+      "file": "14_window_functions.ipynb",
+      "question_count": 50,
+      "format_valid": true,
+      "blank_answers": true
+    }
+  ],
+  "checks": {
+    "exact_counts_and_unique_prompts": true,
+    "all_notebook_python_syntax": true,
+    "english_prompt_metadata": true
+  },
+  "reference_queries": [],
+  "spark_executed": false,
+  "scope": "Notebook structure, setup execution and reference-query execution; this does not mark unattempted learner answers correct.",
+  "note": "Structure only; run with --execute-spark for current integration evidence.",
+  "passed": true
+}

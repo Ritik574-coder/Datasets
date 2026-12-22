@@ -1,5 +1,15 @@
 # Retail OLAP Dirty Dataset — Omnichannel Retail Co.
 
+## Beginner and junior Spark SQL practice
+
+Start with [junior_spark_sql/README.md](junior_spark_sql/README.md) for **14 separate
+English Jupyter notebooks**: 20 questions in each of 13 foundational topics and
+50 window-function questions, **310 total**. Each question has a hint and a blank
+answer cell. A small retail sample and a 16-row window example are included.
+The original [advanced practice notebooks](practice_notebooks/README.md) remain available.
+
+## About the dataset
+
 A multi-year, multi-source, intentionally messy dataset for practicing the full data
 engineering → dimensional modeling → dbt/Snowflake pipeline. Built to be **difficult but
 solvable**: every quality problem is either resolvable with evidence somewhere in the
