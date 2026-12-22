@@ -1,0 +1,155 @@
+{
+  "engine": "polars",
+  "tables": {
+    "pos_loyalty_customers": {
+      "observed": 49000,
+      "expected": 49000,
+      "passed": true
+    },
+    "pos_sales": {
+      "observed": 233150,
+      "expected": 233150,
+      "passed": true
+    },
+    "promotions": {
+      "observed": 190,
+      "expected": 190,
+      "passed": true
+    },
+    "store_change_events": {
+      "observed": 275,
+      "expected": 275,
+      "passed": true
+    },
+    "store_master": {
+      "observed": 530,
+      "expected": 530,
+      "passed": true
+    },
+    "ecommerce_customers": {
+      "observed": 47600,
+      "expected": 47600,
+      "passed": true
+    },
+    "ecommerce_orders": {
+      "observed": 122691,
+      "expected": 122691,
+      "passed": true
+    },
+    "crm_customer_change_events": {
+      "observed": 31729,
+      "expected": 31729,
+      "passed": true
+    },
+    "crm_customers": {
+      "observed": 73850,
+      "expected": 73850,
+      "passed": true
+    },
+    "inventory_snapshots": {
+      "observed": 576935,
+      "expected": 576935,
+      "passed": true
+    },
+    "warehouse_master": {
+      "observed": 16,
+      "expected": 16,
+      "passed": true
+    },
+    "employee_change_events": {
+      "observed": 9086,
+      "expected": 9086,
+      "passed": true
+    },
+    "employee_master": {
+      "observed": 20252,
+      "expected": 20252,
+      "passed": true
+    },
+    "suppliers_master": {
+      "observed": 459,
+      "expected": 459,
+      "passed": true
+    },
+    "reviews": {
+      "observed": 130771,
+      "expected": 130771,
+      "passed": true
+    },
+    "returns": {
+      "observed": 47315,
+      "expected": 47315,
+      "passed": true
+    },
+    "shipments": {
+      "observed": 164477,
+      "expected": 164477,
+      "passed": true
+    },
+    "payments": {
+      "observed": 221454,
+      "expected": 221454,
+      "passed": true
+    },
+    "bridge_product_supplier": {
+      "observed": 27052,
+      "expected": 27052,
+      "passed": true
+    },
+    "product_alias_crosswalk": {
+      "observed": 317,
+      "expected": 317,
+      "passed": true
+    },
+    "product_category_change_history": {
+      "observed": 396,
+      "expected": 396,
+      "passed": true
+    },
+    "product_master": {
+      "observed": 20377,
+      "expected": 20377,
+      "passed": true
+    },
+    "product_name_change_history": {
+      "observed": 680,
+      "expected": 680,
+      "passed": true
+    }
+  },
+  "checks": {
+    "promotions_value_fidelity": {
+      "rows": 190,
+      "passed": true
+    },
+    "store_master_value_fidelity": {
+      "rows": 530,
+      "passed": true
+    },
+    "nested_items": {
+      "observed": 337578,
+      "expected": 337578,
+      "passed": true
+    },
+    "warehouse_master_value_fidelity": {
+      "rows": 16,
+      "passed": true
+    },
+    "product_alias_crosswalk_value_fidelity": {
+      "rows": 317,
+      "passed": true
+    },
+    "json_raw": {
+      "observed": 122860,
+      "expected": 122860,
+      "passed": true
+    },
+    "json_quarantine": {
+      "observed": 169,
+      "expected": 169,
+      "passed": true
+    }
+  },
+  "version": "2.2.0",
+  "passed": true
+}

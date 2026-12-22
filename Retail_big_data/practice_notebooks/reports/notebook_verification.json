@@ -1,0 +1,123 @@
+{
+  "scope": "Question-only workbook structure and raw ingestion scaffolds. Business exercise answers are intentionally unsolved.",
+  "packages": {
+    "nbformat": "5.11.1",
+    "pandas": "3.1.2",
+    "polars": "2.2.0",
+    "pyspark": "4.3.0"
+  },
+  "notebooks": {
+    "01_spark_sql_500_questions.ipynb": {
+      "question_count": 500,
+      "topics": 25,
+      "questions_per_topic": [
+        20
+      ],
+      "format_valid": true,
+      "all_code_syntax_valid": true,
+      "unique_question_ids": true,
+      "one_question_per_exercise_cell": true,
+      "no_worked_solutions": true,
+      "scaffold": "executed successfully",
+      "scaffold_output_preview": [
+        "Dataset: /media/ritik/RitikSky/Datasets/Retail_big_data/retail_olap_dirty_dataset",
+        "Business period: 2019-01-01 through 2026-09-15",
+        "Logical tables: 23",
+        "Spark 4.3.0 | registered views: 27",
+        "Sample schema:"
+      ],
+      "passed": true
+    },
+    "02_pyspark_500_questions.ipynb": {
+      "question_count": 500,
+      "topics": 25,
+      "questions_per_topic": [
+        20
+      ],
+      "format_valid": true,
+      "all_code_syntax_valid": true,
+      "unique_question_ids": true,
+      "one_question_per_exercise_cell": true,
+      "no_worked_solutions": true,
+      "scaffold": "executed successfully",
+      "scaffold_output_preview": [
+        "Dataset: /media/ritik/RitikSky/Datasets/Retail_big_data/retail_olap_dirty_dataset",
+        "Business period: 2019-01-01 through 2026-09-15",
+        "Logical tables: 23",
+        "Spark 4.3.0 | registered views: 27",
+        "Sample schema:"
+      ],
+      "passed": true
+    },
+    "03_pandas_100_questions.ipynb": {
+      "question_count": 100,
+      "topics": 25,
+      "questions_per_topic": [
+        4
+      ],
+      "format_valid": true,
+      "all_code_syntax_valid": true,
+      "unique_question_ids": true,
+      "one_question_per_exercise_cell": true,
+      "no_worked_solutions": true,
+      "scaffold": "executed successfully",
+      "scaffold_output_preview": [
+        "Dataset: /media/ritik/RitikSky/Datasets/Retail_big_data/retail_olap_dirty_dataset",
+        "Business period: 2019-01-01 through 2026-09-15",
+        "Logical tables: 23",
+        "Pandas 3.1.2 | available tables: 23",
+        "Use tables['pos_sales'] or another catalog name inside your answer."
+      ],
+      "passed": true
+    },
+    "04_polars_100_questions.ipynb": {
+      "question_count": 100,
+      "topics": 25,
+      "questions_per_topic": [
+        4
+      ],
+      "format_valid": true,
+      "all_code_syntax_valid": true,
+      "unique_question_ids": true,
+      "one_question_per_exercise_cell": true,
+      "no_worked_solutions": true,
+      "scaffold": "executed successfully",
+      "scaffold_output_preview": [
+        "Dataset: /media/ritik/RitikSky/Datasets/Retail_big_data/retail_olap_dirty_dataset",
+        "Business period: 2019-01-01 through 2026-09-15",
+        "Logical tables: 23",
+        "Polars 2.2.0 | available tables: 23",
+        "Use tables['pos_sales'] (a LazyFrame) inside your answer."
+      ],
+      "passed": true
+    }
+  },
+  "checks": {
+    "spark_case_parity": true,
+    "local_case_parity": true,
+    "index_rows": true,
+    "source_files_unchanged": {
+      "checked_files": 77,
+      "changed_files": [],
+      "passed": true
+    }
+  },
+  "reader_integrations": {
+    "spark": {
+      "passed": true,
+      "tables_checked": 23,
+      "version": "4.3.0"
+    },
+    "pandas": {
+      "passed": true,
+      "tables_checked": 23,
+      "version": "3.1.2"
+    },
+    "polars": {
+      "passed": true,
+      "tables_checked": 23,
+      "version": "2.2.0"
+    }
+  },
+  "passed": true
+}

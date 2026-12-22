@@ -1,0 +1,17 @@
+{
+    "sqltools.connections": [
+        {
+            "pgOptions": {
+                "ssl": true
+            },
+            "previewLimit": 50,
+            "server": "default-workgroup.219399225390.ap-south-1.redshift-serverless.amazonaws.com",
+            "port": 5439,
+            "askForPassword": true,
+            "driver": "Redshift Driver (Dedicated ver)",
+            "name": "Redshift-Dev",
+            "database": "dev",
+            "username": "IAM:ritiksky"
+        }
+    ]
+}

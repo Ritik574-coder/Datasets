@@ -1,0 +1,12 @@
+# GitHub rejects any file larger than 100 MiB.
+Database/AdventureWorks2022.bak
+Database/WideWorldImporters-Full.bak
+
+# Archive of the extracted Retail_big_data folder.
+Retail_big_data.zip
+
+# Local editor and agent metadata
+**/.qodo/
+**/.ipynb_checkpoints/
+**/__pycache__/
+**/.DS_Store

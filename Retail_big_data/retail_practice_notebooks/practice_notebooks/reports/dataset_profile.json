@@ -1,0 +1,742 @@
+{
+  "dataset_root": "retail_olap_dirty_dataset",
+  "scope": "Every data record in every CSV and JSONL file; all docs read separately. No sampling. Key duplicates are raw exact keys, not entity matches. Nested null-parent absence is not counted as a leaf null. Date extrema use ISO date prefixes, not a complete timezone parser.",
+  "file_count": 77,
+  "table_count": 23,
+  "total_bytes": 508044895,
+  "total_source_records": 1778771,
+  "valid_source_records": 1778602,
+  "invalid_json_records": 169,
+  "tables": {
+    "pos_loyalty_customers": {
+      "files": 1,
+      "rows": 49000,
+      "valid_rows": 49000,
+      "invalid_json": 0,
+      "key_columns": [
+        "loyalty_id"
+      ],
+      "schema_variants": [
+        [
+          "loyalty_id",
+          "customer_name",
+          "phone",
+          "city",
+          "enrollment_date",
+          "source_system",
+          "source_file",
+          "ingestion_timestamp",
+          "batch_id"
+        ]
+      ],
+      "distinct_keys": 49000,
+      "extra_rows_at_declared_key": 0,
+      "duplicated_keys": 0
+    },
+    "pos_sales": {
+      "files": 9,
+      "rows": 233150,
+      "valid_rows": 233150,
+      "invalid_json": 0,
+      "key_columns": [
+        "pos_transaction_id",
+        "line_number"
+      ],
+      "schema_variants": [
+        [
+          "source_record_id",
+          "pos_transaction_id",
+          "line_number",
+          "transaction_date",
+          "store_code",
+          "store_region",
+          "product_code",
+          "product_name",
+          "category_name",
+          "supplier_name",
+          "customer_id",
+          "employee_id",
+          "quantity",
+          "unit_price",
+          "discount_pct",
+          "tax_amount",
+          "gross_amount",
+          "net_amount",
+          "currency",
+          "payment_method",
+          "promo_code",
+          "channel",
+          "order_status",
+          "source_system",
+          "source_file",
+          "ingestion_timestamp",
+          "batch_id"
+        ]
+      ],
+      "distinct_keys": 229161,
+      "extra_rows_at_declared_key": 3989,
+      "duplicated_keys": 2473
+    },
+    "promotions": {
+      "files": 1,
+      "rows": 190,
+      "valid_rows": 190,
+      "invalid_json": 0,
+      "key_columns": [
+        "promo_code"
+      ],
+      "schema_variants": [
+        [
+          "promo_code",
+          "promo_name",
+          "discount_type",
+          "discount_value",
+          "start_date",
+          "end_date",
+          "channel_applicability",
+          "min_purchase_amount_usd",
+          "source_system",
+          "source_file"
+        ]
+      ],
+      "distinct_keys": 190,
+      "extra_rows_at_declared_key": 0,
+      "duplicated_keys": 0
+    },
+    "store_change_events": {
+      "files": 1,
+      "rows": 275,
+      "valid_rows": 275,
+      "invalid_json": 0,
+      "key_columns": [],
+      "schema_variants": [
+        [
+          "store_id",
+          "event_type",
+          "changed_field",
+          "old_value",
+          "new_value",
+          "event_date",
+          "source_system"
+        ]
+      ],
+      "distinct_keys": null,
+      "extra_rows_at_declared_key": null,
+      "duplicated_keys": null
+    },
+    "store_master": {
+      "files": 1,
+      "rows": 530,
+      "valid_rows": 530,
+      "invalid_json": 0,
+      "key_columns": [
+        "store_id"
+      ],
+      "schema_variants": [
+        [
+          "store_id",
+          "store_name",
+          "store_type",
+          "country",
+          "state_province",
+          "city",
+          "address_line",
+          "postal_code",
+          "region",
+          "opening_date",
+          "closing_date",
+          "store_status",
+          "manager_employee_id",
+          "square_footage",
+          "source_system",
+          "source_file",
+          "ingestion_timestamp",
+          "batch_id"
+        ]
+      ],
+      "distinct_keys": 520,
+      "extra_rows_at_declared_key": 10,
+      "duplicated_keys": 10
+    },
+    "ecommerce_customers": {
+      "files": 1,
+      "rows": 47600,
+      "valid_rows": 47600,
+      "invalid_json": 0,
+      "key_columns": [
+        "customerId"
+      ],
+      "schema_variants": [],
+      "distinct_keys": 47600,
+      "extra_rows_at_declared_key": 0,
+      "duplicated_keys": 0
+    },
+    "ecommerce_orders": {
+      "files": 8,
+      "rows": 122860,
+      "valid_rows": 122691,
+      "invalid_json": 169,
+      "key_columns": [
+        "order.order_id"
+      ],
+      "schema_variants": [],
+      "distinct_keys": 121000,
+      "extra_rows_at_declared_key": 1691,
+      "duplicated_keys": 1691
+    },
+    "crm_customer_change_events": {
+      "files": 1,
+      "rows": 31729,
+      "valid_rows": 31729,
+      "invalid_json": 0,
+      "key_columns": [],
+      "schema_variants": [
+        [
+          "cust_id",
+          "event_type",
+          "changed_field",
+          "old_value",
+          "new_value",
+          "event_date",
+          "source_system",
+          "ingestion_timestamp"
+        ]
+      ],
+      "distinct_keys": null,
+      "extra_rows_at_declared_key": null,
+      "duplicated_keys": null
+    },
+    "crm_customers": {
+      "files": 1,
+      "rows": 73850,
+      "valid_rows": 73850,
+      "invalid_json": 0,
+      "key_columns": [
+        "cust_id"
+      ],
+      "schema_variants": [
+        [
+          "cust_id",
+          "customer_number",
+          "full_name",
+          "gender",
+          "date_of_birth",
+          "email_address",
+          "phone_number",
+          "country",
+          "state_province",
+          "city",
+          "postal_code",
+          "registration_date",
+          "customer_segment",
+          "customer_status",
+          "source_system",
+          "source_file",
+          "ingestion_timestamp",
+          "batch_id"
+        ]
+      ],
+      "distinct_keys": 72800,
+      "extra_rows_at_declared_key": 1050,
+      "duplicated_keys": 1050
+    },
+    "inventory_snapshots": {
+      "files": 8,
+      "rows": 576935,
+      "valid_rows": 576935,
+      "invalid_json": 0,
+      "key_columns": [
+        "sku",
+        "location_type",
+        "location_id",
+        "snapshot_date"
+      ],
+      "schema_variants": [
+        [
+          "sku",
+          "location_type",
+          "location_id",
+          "snapshot_date",
+          "opening_stock",
+          "received_qty",
+          "sold_qty",
+          "returned_qty",
+          "damaged_qty",
+          "closing_stock",
+          "unit_cost_usd",
+          "inventory_value_usd",
+          "source_system",
+          "source_file",
+          "ingestion_timestamp",
+          "batch_id"
+        ]
+      ],
+      "distinct_keys": 566648,
+      "extra_rows_at_declared_key": 10287,
+      "duplicated_keys": 10279
+    },
+    "warehouse_master": {
+      "files": 1,
+      "rows": 16,
+      "valid_rows": 16,
+      "invalid_json": 0,
+      "key_columns": [
+        "warehouse_id"
+      ],
+      "schema_variants": [
+        [
+          "warehouse_id",
+          "warehouse_name",
+          "country",
+          "state_province",
+          "city",
+          "capacity_units",
+          "warehouse_type",
+          "opened_date",
+          "source_system",
+          "source_file"
+        ]
+      ],
+      "distinct_keys": 16,
+      "extra_rows_at_declared_key": 0,
+      "duplicated_keys": 0
+    },
+    "employee_change_events": {
+      "files": 1,
+      "rows": 9086,
+      "valid_rows": 9086,
+      "invalid_json": 0,
+      "key_columns": [],
+      "schema_variants": [
+        [
+          "employee_id",
+          "event_type",
+          "changed_field",
+          "old_value",
+          "new_value",
+          "event_date",
+          "source_system",
+          "ingestion_timestamp"
+        ]
+      ],
+      "distinct_keys": null,
+      "extra_rows_at_declared_key": null,
+      "duplicated_keys": null
+    },
+    "employee_master": {
+      "files": 1,
+      "rows": 20252,
+      "valid_rows": 20252,
+      "invalid_json": 0,
+      "key_columns": [
+        "employee_id"
+      ],
+      "schema_variants": [
+        [
+          "employee_id",
+          "employee_name",
+          "department",
+          "role",
+          "store_id",
+          "manager_id",
+          "hire_date",
+          "termination_date",
+          "employment_status",
+          "annual_salary_usd",
+          "source_system",
+          "source_file",
+          "ingestion_timestamp",
+          "batch_id"
+        ]
+      ],
+      "distinct_keys": 20000,
+      "extra_rows_at_declared_key": 252,
+      "duplicated_keys": 252
+    },
+    "suppliers_master": {
+      "files": 1,
+      "rows": 459,
+      "valid_rows": 459,
+      "invalid_json": 0,
+      "key_columns": [
+        "supplier_id"
+      ],
+      "schema_variants": [
+        [
+          "supplier_id",
+          "supplier_name",
+          "country",
+          "state_province",
+          "city",
+          "contact_name",
+          "contact_email",
+          "contact_phone",
+          "contract_start_date",
+          "contract_end_date",
+          "supplier_status",
+          "payment_terms_days",
+          "lead_time_days",
+          "source_system",
+          "source_file",
+          "ingestion_timestamp",
+          "batch_id"
+        ]
+      ],
+      "distinct_keys": 450,
+      "extra_rows_at_declared_key": 9,
+      "duplicated_keys": 9
+    },
+    "reviews": {
+      "files": 9,
+      "rows": 130771,
+      "valid_rows": 130771,
+      "invalid_json": 0,
+      "key_columns": [
+        "review_id"
+      ],
+      "schema_variants": [
+        [
+          "review_id",
+          "sku",
+          "user_id",
+          "display_name",
+          "rating",
+          "review_text",
+          "review_date",
+          "verified_purchase",
+          "sentiment_label",
+          "helpful_votes",
+          "source_system",
+          "source_file",
+          "ingestion_timestamp",
+          "batch_id"
+        ]
+      ],
+      "distinct_keys": 130771,
+      "extra_rows_at_declared_key": 0,
+      "duplicated_keys": 0
+    },
+    "returns": {
+      "files": 9,
+      "rows": 47315,
+      "valid_rows": 47315,
+      "invalid_json": 0,
+      "key_columns": [
+        "return_id"
+      ],
+      "schema_variants": [
+        [
+          "return_id",
+          "order_id",
+          "order_line_id",
+          "customer_id",
+          "sku",
+          "return_date",
+          "quantity_purchased_ref",
+          "quantity_returned",
+          "return_reason",
+          "refund_amount",
+          "expected_refund_amount_ref",
+          "refund_method",
+          "return_status",
+          "channel",
+          "source_system",
+          "source_file",
+          "ingestion_timestamp",
+          "batch_id"
+        ]
+      ],
+      "distinct_keys": 47315,
+      "extra_rows_at_declared_key": 0,
+      "duplicated_keys": 0
+    },
+    "shipments": {
+      "files": 9,
+      "rows": 164477,
+      "valid_rows": 164477,
+      "invalid_json": 0,
+      "key_columns": [
+        "shipment_id"
+      ],
+      "schema_variants": [
+        [
+          "shipment_id",
+          "order_id",
+          "warehouse_id",
+          "ship_date",
+          "carrier",
+          "skus_shipped",
+          "delivery_status",
+          "delivered_date",
+          "source_system",
+          "source_file",
+          "ingestion_timestamp",
+          "batch_id"
+        ]
+      ],
+      "distinct_keys": 164477,
+      "extra_rows_at_declared_key": 0,
+      "duplicated_keys": 0
+    },
+    "payments": {
+      "files": 9,
+      "rows": 221454,
+      "valid_rows": 221454,
+      "invalid_json": 0,
+      "key_columns": [
+        "payment_id"
+      ],
+      "schema_variants": [
+        [
+          "payment_id",
+          "order_id",
+          "payment_date",
+          "amount",
+          "currency",
+          "payment_method",
+          "payment_status",
+          "processor_reference",
+          "channel",
+          "source_system",
+          "source_file",
+          "ingestion_timestamp",
+          "batch_id"
+        ]
+      ],
+      "distinct_keys": 221454,
+      "extra_rows_at_declared_key": 0,
+      "duplicated_keys": 0
+    },
+    "bridge_product_supplier": {
+      "files": 1,
+      "rows": 27052,
+      "valid_rows": 27052,
+      "invalid_json": 0,
+      "key_columns": [
+        "sku",
+        "supplier_id"
+      ],
+      "schema_variants": [
+        [
+          "sku",
+          "supplier_id",
+          "is_primary_supplier",
+          "unit_supply_cost_usd"
+        ]
+      ],
+      "distinct_keys": 27052,
+      "extra_rows_at_declared_key": 0,
+      "duplicated_keys": 0
+    },
+    "product_alias_crosswalk": {
+      "files": 1,
+      "rows": 317,
+      "valid_rows": 317,
+      "invalid_json": 0,
+      "key_columns": [
+        "alias_sku"
+      ],
+      "schema_variants": [
+        [
+          "alias_sku",
+          "current_sku",
+          "alias_type",
+          "effective_date"
+        ]
+      ],
+      "distinct_keys": 316,
+      "extra_rows_at_declared_key": 1,
+      "duplicated_keys": 1
+    },
+    "product_category_change_history": {
+      "files": 1,
+      "rows": 396,
+      "valid_rows": 396,
+      "invalid_json": 0,
+      "key_columns": [],
+      "schema_variants": [
+        [
+          "sku",
+          "old_category",
+          "old_subcategory",
+          "new_category",
+          "new_subcategory",
+          "change_date",
+          "source_system"
+        ]
+      ],
+      "distinct_keys": null,
+      "extra_rows_at_declared_key": null,
+      "duplicated_keys": null
+    },
+    "product_master": {
+      "files": 1,
+      "rows": 20377,
+      "valid_rows": 20377,
+      "invalid_json": 0,
+      "key_columns": [
+        "sku"
+      ],
+      "schema_variants": [
+        [
+          "sku",
+          "product_name",
+          "brand",
+          "department",
+          "category",
+          "subcategory",
+          "supplier_id_primary",
+          "unit_cost_usd",
+          "list_price_usd",
+          "weight_raw",
+          "dimensions_raw",
+          "color",
+          "size",
+          "product_status",
+          "launch_date",
+          "retired_date",
+          "source_system",
+          "source_file",
+          "ingestion_timestamp",
+          "batch_id"
+        ]
+      ],
+      "distinct_keys": 20137,
+      "extra_rows_at_declared_key": 240,
+      "duplicated_keys": 240
+    },
+    "product_name_change_history": {
+      "files": 1,
+      "rows": 680,
+      "valid_rows": 680,
+      "invalid_json": 0,
+      "key_columns": [],
+      "schema_variants": [
+        [
+          "sku",
+          "old_product_name",
+          "new_product_name",
+          "change_date",
+          "source_system"
+        ]
+      ],
+      "distinct_keys": null,
+      "extra_rows_at_declared_key": null,
+      "duplicated_keys": null
+    }
+  },
+  "anomalies": {
+    "pos_sales_business_date_before_launch": 124,
+    "pos_sales_discount_gt_100": 691,
+    "pos_sales_business_date_after_end": 208,
+    "reviews_business_date_before_launch": 12,
+    "reviews_rating_outside_1_to_5": 1821,
+    "returns_business_date_before_launch": 12,
+    "shipments_business_date_before_launch": 36,
+    "shipments_business_date_after_end": 126,
+    "payments_business_date_before_launch": 61,
+    "payments_business_date_after_end": 92
+  },
+  "ecommerce_nested": {
+    "orders_valid_documents": 122691,
+    "orders_items_null": 0,
+    "orders_items_empty": 0,
+    "item_rows": 337578,
+    "item_array_length_3": 26896,
+    "orders_customer_null": 0,
+    "orders_customer_address_null": 3245,
+    "tracking_event_rows": 221003,
+    "item_product_null": 6715,
+    "item_array_length_2": 34049,
+    "item_array_length_1": 27233,
+    "item_array_length_4": 17181,
+    "item_array_length_6": 6175,
+    "item_array_length_5": 11157,
+    "item_negative_unit_price": 3198,
+    "item_negative_tax": 3506,
+    "item_negative_quantity": 1012,
+    "item_zero_quantity": 690,
+    "item_discount_gt_100": 1110
+  },
+  "categorical_counts": {
+    "pos_sales.order_status": {
+      "COMPLETED": 230211,
+      "VOIDED": 2939
+    },
+    "store_change_events.event_type": {
+      "FORMAT_CHANGE": 75,
+      "REGION_REASSIGNMENT": 68,
+      "MANAGER_CHANGE": 65,
+      "TEMP_CLOSURE": 67
+    },
+    "store_change_events.changed_field": {
+      "store_type": 75,
+      "region": 68,
+      "manager_employee_id": 65,
+      "store_status": 67
+    },
+    "ecommerce_orders.order.order_status": {
+      "COMPLETED": 110368,
+      "RETURNED_TO_SENDER": 2368,
+      "CANCELLED": 6192,
+      "PENDING": 3763
+    },
+    "crm_customer_change_events.event_type": {
+      "STATUS_CHANGE": 6395,
+      "SEGMENT_CHANGE": 6332,
+      "EMAIL_CHANGE": 6282,
+      "ADDRESS_CHANGE": 6324,
+      "PHONE_CHANGE": 6396
+    },
+    "crm_customer_change_events.changed_field": {
+      "customer_status": 6395,
+      "customer_segment": 6332,
+      "email_address": 6282,
+      "address": 6324,
+      "phone_number": 6396
+    },
+    "inventory_snapshots.location_type": {
+      "STORE": 557202,
+      "WAREHOUSE": 19733
+    },
+    "employee_change_events.event_type": {
+      "DEPARTMENT_CHANGE": 1740,
+      "STORE_TRANSFER": 1790,
+      "MANAGER_CHANGE": 1795,
+      "PROMOTION": 1758,
+      "SALARY_ADJUSTMENT": 1751,
+      "REHIRE": 252
+    },
+    "employee_change_events.changed_field": {
+      "department": 1740,
+      "manager_id": 2770,
+      "role": 1758,
+      "store_id": 815,
+      "annual_salary_usd": 1751,
+      "employment_status": 252
+    },
+    "returns.return_status": {
+      "COMPLETED": 22642,
+      "REJECTED": 5597,
+      "PENDING": 4740,
+      "APPROVED": 14336
+    },
+    "shipments.delivery_status": {
+      "DELIVERED": 141499,
+      "OUT_FOR_DELIVERY": 6440,
+      "IN_TRANSIT": 9915,
+      "RETURNED_TO_SENDER": 4962,
+      "LOST": 1661
+    },
+    "payments.payment_status": {
+      "SUCCESS": 196034,
+      "FAILED": 17830,
+      "PENDING": 3849,
+      "REFUNDED": 3741
+    },
+    "product_alias_crosswalk.alias_type": {
+      "REINTRODUCED_REPLACEMENT": 137,
+      "LEGACY_CODE_MIGRATION": 180
+    }
+  }
+}
